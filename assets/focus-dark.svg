@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="t d">
-<title id="t">Áreas de interés</title><desc id="d">Software engineering, inteligencia artificial aplicada, sistemas y herramientas agentic.</desc>
+<title id="t">Áreas de interés</title><desc id="d">Software engineering, inteligencia artificial aplicada, sistemas y herramientas con agentes.</desc>
 <style>.s{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}.m{font-family:'JetBrains Mono',ui-monospace,Consolas,monospace}@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}.hot{animation:pulse 3.6s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.hot{animation:none}}</style>
 <defs>
       <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFA114"/><stop offset=".52" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>

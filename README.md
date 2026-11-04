@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-animated.svg" width="100%" alt="Aritz González. Ingeniería de software, inteligencia artificial aplicada y sistemas con agentes. Ideas claras. Sistemas que funcionan." />
+<img src="./assets/hero-animated.svg" width="100%" alt="Aritz González. Ingeniería de software, inteligencia artificial aplicada y sistemas con agentes. Entender el sistema. Construir con criterio." />
 
 <p>
   <a href="https://github.com/aritzgsc">GITHUB / @ARITZGSC</a>
@@ -119,7 +119,7 @@ Prototipo web multipágina para un restaurante ficticio: portada, carta, experie
 | **Lenguajes** | Python · C · C++ · Java · JavaScript · SQL · PowerShell · HTML · CSS |
 | **Aplicaciones y sistemas** | Django · FastAPI · REST · SQLite · MariaDB · Docker · arquitectura cliente-servidor |
 | **IA aplicada y visión** | Gemini · PyTorch · YOLO-World · OpenCLIP · embeddings · FAISS |
-| **Herramientas agentic** | OpenCode · MCP · Playwright · agentes · automatización |
+| **Herramientas para agentes** | OpenCode · MCP · Playwright · agentes · automatización |
 
 <sub>La tabla recoge tecnologías utilizadas en distintos proyectos; no implica el mismo nivel de profundidad en todas ni constituye una lista de certificaciones.</sub>
 
@@ -150,10 +150,8 @@ El mejor lugar para conocer mi trabajo es explorar los repositorios: ahí están
 
 <p align="center">
   <a href="https://github.com/aritzgsc"><strong>GITHUB · @ARITZGSC</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/QuemandoTokenss"><strong>QUEMANDO TOKENS</strong></a>
 </p>
 
-<img src="./assets/footer-animated.svg" width="100%" alt="Ideas claras. Sistemas que funcionan. Seguimos construyendo. Aritz González." />
+<img src="./assets/footer-animated.svg" width="100%" alt="Entender el sistema. Construir con criterio. Aritz González." />
 
 <p align="center"><sub>Proyectos personales y académicos · Bilbao, Euskadi · Universidad de Deusto</sub></p>

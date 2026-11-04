@@ -17,7 +17,7 @@
 <text x="95" y="310" font-family="Inter,Arial,sans-serif" font-size="100" font-weight="850" fill="#F2F4F7" letter-spacing="-3">ARITZ</text>
 <text x="95" y="420" font-family="Inter,Arial,sans-serif" font-size="100" font-weight="850" fill="#F2F4F7" letter-spacing="-3">GONZÁLEZ<tspan fill="#FFA114">.</tspan></text>
 <rect x="100" y="462" width="145" height="7" rx="3.5" fill="url(#horizontal)"/>
-<text x="100" y="530" font-family="Inter,Arial,sans-serif" font-size="28" fill="#AAB4C0">Ideas claras. Sistemas que funcionan.</text>
+<text x="100" y="530" font-family="Inter,Arial,sans-serif" font-size="28" fill="#AAB4C0">Entender el sistema. Construir con criterio.</text>
 <g transform="translate(1010 330)"><circle r="155" fill="none" stroke="#52606D" stroke-dasharray="4 10" stroke-width="2"/><circle r="112" fill="none" stroke="url(#horizontal)" stroke-width="3"/><circle r="58" fill="#171E28" stroke="url(#horizontal)" stroke-width="4"/><path d="M0 -33C-20 -10 -17 9 0 29C19 9 19 -10 0 -33Z" fill="url(#flame)"/><circle r="6" fill="#FFD9A0"/></g>
 <text x="1180" y="563" text-anchor="end" font-family="'JetBrains Mono',monospace" font-size="14" fill="#778391" letter-spacing="2">CONSTRUIR · CONECTAR · VERIFICAR</text>
 </svg>
