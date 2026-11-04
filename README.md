@@ -101,40 +101,6 @@ Seis proyectos. Distintos problemas, arquitecturas y decisiones técnicas. Las f
 
 <img src="./assets/tech-stack.svg" width="100%" alt="Stack tecnológico agrupado en lenguajes, aplicaciones y datos, e IA aplicada y herramientas de agentes." />
 
-<p><sub>LANGUAGES / RUNTIMES</sub></p>
-<p>
-  <img src="./assets/tech-icons/python.svg" width="22" height="22" alt="" /> <b>Python</b> &nbsp;
-  <img src="./assets/tech-icons/c.svg" width="22" height="22" alt="" /> <b>C</b> &nbsp;
-  <img src="./assets/tech-icons/cplusplus.svg" width="22" height="22" alt="" /> <b>C++</b> &nbsp;
-  <img src="./assets/tech-icons/java.svg" width="22" height="22" alt="" /> <b>Java</b> &nbsp;
-  <img src="./assets/tech-icons/javascript.svg" width="22" height="22" alt="" /> <b>JavaScript</b> &nbsp;
-  <img src="./assets/tech-icons/html5.svg" width="22" height="22" alt="" /> <b>HTML</b> &nbsp;
-  <img src="./assets/tech-icons/css.svg" width="22" height="22" alt="" /> <b>CSS</b> &nbsp;
-  <img src="./assets/tech-icons/powershell.svg" width="22" height="22" alt="" /> <b>PowerShell</b>
-</p>
-
-<p><sub>APPLICATIONS / DATA</sub></p>
-<p>
-  <img src="./assets/tech-icons/django.svg" width="22" height="22" alt="" /> <b>Django</b> &nbsp;
-  <img src="./assets/tech-icons/fastapi.svg" width="22" height="22" alt="" /> <b>FastAPI</b> &nbsp;
-  <img src="./assets/tech-icons/sqlite.svg" width="22" height="22" alt="" /> <b>SQLite</b> &nbsp;
-  <img src="./assets/tech-icons/mariadb.svg" width="22" height="22" alt="" /> <b>MariaDB</b> &nbsp;
-  <img src="./assets/tech-icons/docker.svg" width="22" height="22" alt="" /> <b>Docker</b> &nbsp;
-  <img src="./assets/tech-icons/git.svg" width="22" height="22" alt="" /> <b>Git</b>
-</p>
-
-<p><sub>APPLIED AI / AGENTIC TOOLING</sub></p>
-<p>
-  <img src="./assets/tech-icons/gemini.svg" width="22" height="22" alt="" /> <b>Gemini</b> &nbsp;
-  <img src="./assets/tech-icons/pytorch.svg" width="22" height="22" alt="" /> <b>PyTorch</b> &nbsp;
-  <img src="./assets/tech-icons/yolo-world.svg" width="22" height="22" alt="" /> <b>YOLO-World</b> &nbsp;
-  <img src="./assets/tech-icons/openclip.svg" width="22" height="22" alt="" /> <b>OpenCLIP</b> &nbsp;
-  <img src="./assets/tech-icons/faiss.svg" width="22" height="22" alt="" /> <b>FAISS</b> &nbsp;
-  <img src="./assets/tech-icons/opencode.svg" width="22" height="22" alt="" /> <b>OpenCode</b> &nbsp;
-  <img src="./assets/tech-icons/mcp.svg" width="22" height="22" alt="" /> <b>MCP</b> &nbsp;
-  <img src="./assets/tech-icons/playwright.svg" width="22" height="22" alt="" /> <b>Playwright</b>
-</p>
-
 <sub>Las tecnologías aparecen porque se han utilizado en proyectos; no representan certificaciones ni un nivel homogéneo de dominio. Los pictogramas conceptuales no son logotipos oficiales.</sub>
 
 <img src="./assets/divider-animated.svg" width="100%" alt="" />
