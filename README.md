@@ -1,113 +1,159 @@
 <div align="center">
 
-<img src="./assets/hero-loop.gif" width="100%" alt="Animated visual identity: Build with intent. Software engineering, applied AI and agentic systems." />
+<img src="./assets/hero-animated.svg" width="100%" alt="Aritz González. Ingeniería de software, inteligencia artificial aplicada y sistemas con agentes. Ideas claras. Sistemas que funcionan." />
 
-<h3>Software engineering · Applied AI · Agentic systems</h3>
+<p>
+  <a href="https://github.com/aritzgsc">GITHUB / @ARITZGSC</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/QuemandoTokenss">QUEMANDO TOKENS</a>
+  &nbsp; · &nbsp;
+  UNIVERSIDAD DE DEUSTO
+</p>
 
-<p><a href="https://github.com/aritzgsc">@aritzgsc</a> &nbsp;·&nbsp; University of Deusto &nbsp;·&nbsp; Computer Engineering, third year</p>
+<sub><a href="#sobre-mí">SOBRE MÍ</a> &nbsp;·&nbsp; <a href="#proyectos">PROYECTOS</a> &nbsp;·&nbsp; <a href="#áreas-de-interés">ÁREAS</a> &nbsp;·&nbsp; <a href="#cómo-trabajo">MÉTODO</a> &nbsp;·&nbsp; <a href="#comunidad">COMUNIDAD</a></sub>
 
 </div>
 
-<p align="center"><img src="./assets/systems-signal.svg" width="100%" alt="Architecture, data, integration and verification connected by a moving signal." /></p>
+<img src="./assets/divider-animated.svg" width="100%" alt="" />
 
-## I care about what happens between the pieces.
+### 01 / Sobre mí
 
-I am a third-year Computer Engineering student at the University of Deusto. I like building software, but I am just as interested in understanding the system behind it: how components communicate, where state lives, what happens when something fails, and how a solution can be tested and maintained.
+**Estudiante de 3.º de Ingeniería Informática en la Universidad de Deusto. Me interesa construir software y entender qué ocurre entre las piezas.**
 
-My work spans developer tooling built around AI agents, computer-vision prototypes, web and desktop applications, and client-server systems. Applied AI is a particular interest; I approach it as engineering, with explicit tools, data flow, boundaries and human review—not as a magic layer added on top.
+Disfruto trabajando en sistemas completos: cómo se comunican sus componentes, dónde vive el estado, cómo se mueven los datos y qué decisiones hacen que una solución sea clara, mantenible y verificable.
 
-Across the projects below, I took primary responsibility for technical development and integration. Several are academic team projects; their repositories retain the original team context and contribution history. Everything shown here is personal or academic work, not commercial production experience.
+Mi foco combina **ingeniería de software, inteligencia artificial aplicada, visión artificial y herramientas basadas en agentes**. Me interesa especialmente llevar la IA a sistemas concretos: conectar modelos, datos, herramientas e interfaces sin tratarla como una capa mágica.
 
-## Selected work / six systems, six different problems
+En los seis proyectos documentados he asumido la **responsabilidad principal del desarrollo y la supervisión técnica**. Cuando el trabajo es académico y compartido, cada repositorio conserva su contexto de equipo y su historial real de contribuciones.
 
-<table>
+<img src="./assets/divider-animated.svg" width="100%" alt="" />
+
+### 02 / Proyectos
+
+**Seis proyectos. Distintos problemas, arquitecturas y decisiones técnicas.**
+
+<table width="100%">
   <tr>
-    <td width="50%" valign="top"><a href="https://github.com/aritzgsc/OpenCode_Config"><img src="./assets/project-opencode.svg" width="100%" alt="OpenCode Config — personal developer tooling for agent workflows, delegation and automation." /></a></td>
-    <td width="50%" valign="top"><a href="https://github.com/aritzgsc/IKEA_App"><img src="./assets/project-ikea.svg" width="100%" alt="IKEA App — academic team prototype combining remote and local computer vision for furniture recognition." /></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/aritzgsc/OpenCode_Config"><img src="./assets/project-opencode.svg" width="100%" alt="OpenCode Config. Herramienta personal para agentes, delegación y automatización con OpenCode, JavaScript, PowerShell y MCP." /></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/aritzgsc/IKEA_App"><img src="./assets/project-ikea.svg" width="100%" alt="IKEA App. Prototipo académico de reconocimiento de mobiliario con IA híbrida, Gemini, YOLO-World, OpenCLIP y FAISS." /></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="https://github.com/aritzgsc/DeustoCommerce"><img src="./assets/project-deustocommerce.svg" width="100%" alt="DeustoCommerce — academic team project with C administration and C++ client-server modules." /></a></td>
-    <td width="50%" valign="top"><a href="https://github.com/aritzgsc/Remote_Jobs_IW"><img src="./assets/project-remotejobs.svg" width="100%" alt="Remote Jobs — academic team project, a Django platform prototype for junior roles and internships." /></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/aritzgsc/DeustoCommerce"><img src="./assets/project-deustocommerce.svg" width="100%" alt="DeustoCommerce. Sistema académico modular con administración en C, cliente y servidor C++ y persistencia SQLite." /></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/aritzgsc/Remote_Jobs_IW"><img src="./assets/project-remotejobs.svg" width="100%" alt="Remote Jobs. Aplicación académica Django para buscar empleo junior y prácticas con filtros, perfiles y ofertas guardadas." /></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="https://github.com/aritzgsc/DeustoTrips-Equipo-11"><img src="./assets/project-deustotrips.svg" width="100%" alt="DeustoTrips — academic team project, a Java Swing travel and accommodation manager with MariaDB." /></a></td>
-    <td width="50%" valign="top"><a href="https://github.com/aritzgsc/Prototipo_Web_Restaurante"><img src="./assets/project-elroble.svg" width="100%" alt="El Roble de Aritz — academic responsive multi-page restaurant website built with HTML and CSS." /></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/aritzgsc/DeustoTrips-Equipo-11"><img src="./assets/project-deustotrips.svg" width="100%" alt="DeustoTrips. Aplicación académica Java Swing para gestionar viajes y alojamientos con arquitectura cliente-servidor y MariaDB." /></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/aritzgsc/Prototipo_Web_Restaurante"><img src="./assets/project-elroble.svg" width="100%" alt="El Roble de Aritz. Prototipo web académico multipágina, responsive, realizado con HTML y CSS." /></a></td>
   </tr>
 </table>
 
 <details>
-<summary><strong>Open the technical notes for each project</strong></summary>
+<summary><strong>Ver el enfoque técnico de cada proyecto</strong></summary>
 
-### 01 · OpenCode Config — personal developer tooling
-A configurable Windows environment for OpenCode: specialised agents, delegation, reusable skills and commands, JavaScript plugins, MCP/Playwright integration, ntfy notifications and PowerShell automation. Sensitive local values are kept separate from sanitised, versioned templates.
+#### 01 · OpenCode Config — herramientas para desarrollo con agentes
 
-**Used in the project:** OpenCode · JavaScript · PowerShell · MCP · Playwright · ntfy.
+Configuración modular de OpenCode para Windows, con agentes especializados, comandos y skills reutilizables, plugins JavaScript, integración MCP/Playwright y automatización mediante PowerShell. El entorno coordina servicios y canales de notificación, y separa las plantillas públicas de los valores sensibles locales.
 
-[Repository →](https://github.com/aritzgsc/OpenCode_Config)
+**Tipo:** proyecto personal.  
+**Tecnologías:** OpenCode · JavaScript · PowerShell · MCP · Playwright · ntfy.
 
-### 02 · IKEA App — academic team project
-A mobile-oriented furniture-recognition prototype. The frontend explores camera and device-sensor interactions; the Python/FastAPI backend combines Gemini with a local YOLO-World → OpenCLIP → FAISS retrieval path. The hosted demo is documented in the repository, but its current availability is not claimed here.
+[Ver repositorio →](https://github.com/aritzgsc/OpenCode_Config)
 
-**Used in the project:** Python · FastAPI · Gemini · YOLO-World · OpenCLIP · FAISS · HTML · CSS · JavaScript.
+#### 02 · IKEA App — reconocimiento visual e interacción móvil
 
-[Repository →](https://github.com/aritzgsc/IKEA_App)
+Prototipo académico de una experiencia de compra interactiva. Combina cámara y sensores del móvil con un backend de visión híbrido: Gemini como motor remoto y una ruta local basada en YOLO-World, OpenCLIP y FAISS para localizar productos a partir de imágenes.
 
-### 03 · DeustoCommerce — academic team project
-A modular commerce system split between a C administration module and C++ client/server components. The work covers catalogue and inventory operations, SQLite persistence, concurrent connections, server-side tasks and protected communication.
+**Tipo:** proyecto académico de equipo.  
+**Tecnologías:** Python · Gemini · YOLO-World · OpenCLIP · FAISS · HTML · CSS · JavaScript.
 
-**Used in the project:** C · C++ · SQLite · OpenSSL · libsodium · libcurl.
+[Ver repositorio →](https://github.com/aritzgsc/IKEA_App)
 
-[Repository →](https://github.com/aritzgsc/DeustoCommerce)
+#### 03 · DeustoCommerce — sistema modular de comercio
 
-### 04 · Remote Jobs — academic team project
-A Django application prototype for junior roles and internships, with combined search filters, sorting and pagination, user profiles, saved offers, configurable authentication and Django Admin. Demo data and deployment limitations are documented in the repository.
+Simulación de una plataforma de comercio electrónico dividida en un módulo administrador en C y componentes cliente/servidor en C++. Trabaja catálogo, inventario, concurrencia, tareas de servidor y comunicación protegida, con SQLite como persistencia.
 
-**Used in the project:** Python · Django · SQLite · django-allauth · HTML · CSS.
+**Tipo:** proyecto académico de equipo.  
+**Tecnologías:** C · C++ · SQLite · OpenSSL · libsodium · libcurl.
 
-[Repository →](https://github.com/aritzgsc/Remote_Jobs_IW)
+[Ver repositorio →](https://github.com/aritzgsc/DeustoCommerce)
 
-### 05 · DeustoTrips — academic team project
-A Java Swing desktop application for managing travel and accommodation workflows. It evolved towards a client-server architecture with MariaDB persistence, search and booking functionality. Payment processing remains simulated.
+#### 04 · Remote Jobs — búsqueda de empleo junior
 
-**Used in the project:** Java · Swing · MariaDB · SQL.
+Aplicación web con Django para explorar ofertas junior y prácticas. Incluye filtros combinables, ordenación y paginación, perfiles de usuario, ofertas guardadas, autenticación configurable y administración de entidades desde Django Admin.
 
-[Repository →](https://github.com/aritzgsc/DeustoTrips-Equipo-11)
+**Tipo:** proyecto académico de equipo.  
+**Tecnologías:** Python · Django · SQLite · django-allauth · HTML · CSS.
 
-### 06 · El Roble de Aritz — academic web project
-A responsive, multi-page website for a restaurant concept, with a home page, seasonal menu, tasting-menu experience, multimedia content and a visual reservation form. Layout and interactions are built with HTML and CSS.
+[Ver repositorio →](https://github.com/aritzgsc/Remote_Jobs_IW)
 
-**Used in the project:** HTML · CSS · responsive design.
+#### 05 · DeustoTrips — gestión de viajes y alojamientos
 
-[Repository →](https://github.com/aritzgsc/Prototipo_Web_Restaurante)
+Aplicación de escritorio Java Swing para gestionar viajes y alojamientos. Evolucionó hacia una arquitectura cliente-servidor con persistencia MariaDB, búsquedas y flujos de reserva. Los pagos permanecen simulados.
+
+**Tipo:** proyecto académico de equipo.  
+**Tecnologías:** Java · Swing · MariaDB · SQL.
+
+[Ver repositorio →](https://github.com/aritzgsc/DeustoTrips-Equipo-11)
+
+#### 06 · El Roble de Aritz — experiencia web estática
+
+Prototipo web multipágina para un restaurante ficticio: portada, carta, experiencia gastronómica y formulario visual de reservas. La estructura se desarrolla con HTML y las interacciones y adaptación a distintos tamaños de pantalla con CSS.
+
+**Tipo:** proyecto académico.  
+**Tecnologías:** HTML · CSS · diseño responsive.
+
+[Ver repositorio →](https://github.com/aritzgsc/Prototipo_Web_Restaurante)
 
 </details>
 
-## The engineering loop
+<img src="./assets/divider-animated.svg" width="100%" alt="" />
 
-<p align="center"><img src="./assets/build-loop.svg" width="100%" alt="Understand, design, build and verify: a connected engineering loop." /></p>
+### 03 / Áreas de interés
 
-I try to keep the process deliberate: understand the constraints, make component boundaries explicit, integrate in small steps, and verify behaviour before calling something finished.
+<img src="./assets/focus-dark.svg" width="100%" alt="Cuatro áreas: ingeniería de software, IA aplicada y visión, sistemas con agentes, y sistemas y datos." />
 
-## Tools, in context
+**Tecnologías utilizadas en proyectos**
 
-| Area | Technologies I have used |
-|:--|:--|
-| **Languages** | Python · C · C++ · Java · JavaScript · SQL · PowerShell · HTML · CSS |
-| **Application engineering** | Django · FastAPI · REST · client/server architecture · SQLite · MariaDB |
-| **Applied AI & vision** | PyTorch · YOLO-World · OpenCLIP · embeddings · FAISS · Gemini |
-| **Developer tooling** | OpenCode · agent workflows · MCP · Playwright · Git |
+| Área | Herramientas y tecnologías |
+| :-- | :-- |
+| **Lenguajes** | Python · C · C++ · Java · JavaScript · SQL · PowerShell · HTML · CSS |
+| **Aplicaciones y sistemas** | Django · FastAPI · REST · SQLite · MariaDB · Docker · arquitectura cliente-servidor |
+| **IA aplicada y visión** | Gemini · PyTorch · YOLO-World · OpenCLIP · embeddings · FAISS |
+| **Herramientas agentic** | OpenCode · MCP · Playwright · agentes · automatización |
 
-These are technologies used across projects—not a ranking of proficiency or a list of certifications.
+<sub>La tabla recoge tecnologías utilizadas en distintos proyectos; no implica el mismo nivel de profundidad en todas ni constituye una lista de certificaciones.</sub>
 
-## Around the work
+<img src="./assets/divider-animated.svg" width="100%" alt="" />
 
-The repositories are the best place to inspect implementation details, setup instructions and limitations. I am especially interested in software engineering, applied AI, computer vision and systems built with agentic tools.
+### 04 / Cómo trabajo
 
-<div align="center">
+<img src="./assets/workflow-animated.svg" width="100%" alt="Mi ciclo de trabajo: entender el contexto, diseñar componentes e interfaces, construir e integrar, y verificar con pruebas y evidencias." />
 
-**BUILD WITH INTENT.**  
-<sub>Understand the problem. Design the system. Make the pieces work together.</sub>
+- **Entender antes de elegir.** Aclarar el problema, el contexto y las restricciones.
+- **Diseñar las conexiones.** Definir responsabilidades, interfaces y flujos de datos.
+- **Construir e integrar.** Avanzar por partes pequeñas que encajen en un sistema coherente.
+- **Verificar antes de afirmar.** Probar el comportamiento, documentar límites y mantener las conclusiones proporcionales a la evidencia.
 
-<a href="https://github.com/aritzgsc">Explore the repositories →</a>
+<img src="./assets/divider-animated.svg" width="100%" alt="" />
 
-</div>
+### 05 / Comunidad
+
+<a href="https://github.com/QuemandoTokenss"><img src="./assets/community.svg" width="100%" alt="Quemando Tokens. Equipo de estudiantes de ingeniería en Bilbao, centrado en software, inteligencia artificial y proyectos construidos en equipo." /></a>
+
+Formo parte de **[Quemando Tokens](https://github.com/QuemandoTokenss)**, un equipo independiente de estudiantes de ingeniería con el que comparto el interés por el software, la inteligencia artificial y convertir ideas en proyectos que funcionen.
+
+<img src="./assets/divider-animated.svg" width="100%" alt="" />
+
+### 06 / Contacto y código
+
+El mejor lugar para conocer mi trabajo es explorar los repositorios: ahí están el código, las decisiones técnicas, las instrucciones de ejecución y las limitaciones de cada proyecto.
+
+<p align="center">
+  <a href="https://github.com/aritzgsc"><strong>GITHUB · @ARITZGSC</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/QuemandoTokenss"><strong>QUEMANDO TOKENS</strong></a>
+</p>
+
+<img src="./assets/footer-animated.svg" width="100%" alt="Ideas claras. Sistemas que funcionan. Seguimos construyendo. Aritz González." />
+
+<p align="center"><sub>Proyectos personales y académicos · Bilbao, Euskadi · Universidad de Deusto</sub></p>

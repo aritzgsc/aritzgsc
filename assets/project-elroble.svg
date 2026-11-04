@@ -1,32 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280" role="img" aria-labelledby="t d">
-<title id="t">El Roble de Aritz</title><desc id="d">ACADEMIC WEB PROJECT. A responsive multi-page restaurant concept built with semantic HTML and CSS-only UI. Technical illustration.</desc>
-<style>
-  .bg{fill:#101610}.panel{fill:#172119;stroke:#304034;stroke-width:1.5}
-  .title{fill:#F1F0E8;font:700 29px 'DejaVu Sans',Arial,sans-serif;letter-spacing:-.7px}
-  .kicker{fill:#D5FF65;font:700 11px 'DejaVu Sans Mono',monospace;letter-spacing:2px}
-  .body{fill:#B7C2B8;font:14px 'DejaVu Sans',Arial,sans-serif}
-  .muted{fill:#829087;font:11px 'DejaVu Sans Mono',monospace;letter-spacing:.7px}
-  .tag{fill:#1E2D22;stroke:#425540;stroke-width:1}.tagtext{fill:#8ECFB5;font:10px 'DejaVu Sans Mono',monospace}
-  .wire{fill:none;stroke:#8ECFB5;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;opacity:.72}
-  .wire2{fill:none;stroke:#D5FF65;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
-  .node{fill:#D5FF65}.node2{fill:#8ECFB5}
-</style>
-<rect class="bg" width="640" height="280" rx="20"/>
-<rect class="panel" x="1" y="1" width="638" height="278" rx="19"/>
-<text class="kicker" x="30" y="35">06  /  ACADEMIC WEB PROJECT</text>
-<text class="title" x="30" y="91">El Roble de Aritz</text>
-<text class="body" x="30" y="148">A responsive multi-page restaurant concept</text><text class="body" x="30" y="171">built with semantic HTML and CSS-only UI.</text>
-<rect class="tag" x="30" y="222" width="52" height="23" rx="11.5"/><text class="tagtext" x="40" y="237">HTML</text><rect class="tag" x="90" y="222" width="52" height="23" rx="11.5"/><text class="tagtext" x="100" y="237">CSS</text><rect class="tag" x="150" y="222" width="90" height="23" rx="11.5"/><text class="tagtext" x="160" y="237">RESPONSIVE</text><rect class="tag" x="248" y="222" width="90" height="23" rx="11.5"/><text class="tagtext" x="258" y="237">CLOUDFLARE</text>
-<path d="M390 24 V256" stroke="#344338" stroke-width="1"/>
-<g transform="translate(398 28)">
-<rect x="15" y="16" width="220" height="205" rx="10" fill="#111A13" stroke="#425540"/>
-<rect x="15" y="16" width="220" height="32" rx="9" fill="#1E2D22"/><text x="28" y="37" fill="#D5FF65" font-family="DejaVu Sans" font-size="10" font-weight="bold">EL ROBLE</text>
-<rect x="28" y="61" width="194" height="76" rx="5" fill="#1E2D22"/>
-<path d="M45 120 C65 70 95 74 116 120 C136 73 170 75 204 120" fill="none" stroke="#8ECFB5" stroke-width="2"/>
-<circle cx="115" cy="100" r="20" fill="none" stroke="#D5FF65" stroke-width="1.5"/>
-<path d="M42 152 H100 M42 162 H84 M42 181 H210" stroke="#829087" stroke-width="2" stroke-linecap="round"/>
-<rect x="28" y="191" width="83" height="18" rx="9" fill="#D5FF65"/><text x="69" y="203" text-anchor="middle" fill="#101610" font-family="DejaVu Sans Mono" font-size="8">EXPLORE MENU</text>
-<path d="M131 199 H220" stroke="#8ECFB5" stroke-width="1" stroke-dasharray="3 4"/>
-</g>
-<text class="muted" x="30" y="265">ARITZ GONZÁLEZ  ·  BUILD WITH INTENT</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="252" viewBox="0 0 640 252" role="img" aria-labelledby="t d">
+<title id="t">El Roble de Aritz</title><desc id="d">ACADÉMICO · WEB. Sitio web responsive multipágina con interacciones construidas en CSS.</desc>
+<style>.s{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}.m{font-family:'JetBrains Mono',ui-monospace,Consolas,monospace}@keyframes beat{0%,100%{opacity:.45}50%{opacity:1}}.pulse{animation:beat 3.8s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.pulse{animation:none}}</style>
+<defs>
+      <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFA114"/><stop offset=".52" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
+      <linearGradient id="horizontal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFA114"/><stop offset=".52" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
+      <linearGradient id="reverse" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#DE1421"/><stop offset=".5" stop-color="#FA6410"/><stop offset="1" stop-color="#FFA114"/></linearGradient>
+      <linearGradient id="background" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121822"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
+      <radialGradient id="heat"><stop offset="0" stop-color="#FA6410" stop-opacity=".30"/><stop offset="1" stop-color="#FA6410" stop-opacity="0"/></radialGradient>
+      <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#222B36" stroke-width="1"/></pattern>
+      <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      <clipPath id="clip"><rect x="1" y="1" width="638" height="250" rx="22"/></clipPath>
+      
+    </defs>
+<g clip-path="url(#clip)"><rect width="640" height="252" fill="url(#background)"/><rect width="640" height="252" fill="url(#grid)" opacity=".58"/><ellipse cx="570" cy="70" rx="170" ry="150" fill="url(#heat)" opacity=".45"/></g>
+<rect x="1" y="1" width="638" height="250" rx="22" fill="none" stroke="#5A3828" stroke-width="1.6"/>
+<path d="M22 28H54" stroke="url(#horizontal)" stroke-width="3" stroke-linecap="round"/>
+<text class="m" x="28" y="54" font-size="10.5" font-weight="700" fill="#FFA114" letter-spacing="1.4">06 / ACADÉMICO · WEB</text>
+<text class="s" x="28" y="98" font-size="27" font-weight="850" fill="#F2F4F7" letter-spacing="-.5">El Roble de Aritz</text>
+<text class="s" x="28" y="135" font-size="14" fill="#AAB4C0">Sitio web responsive multipágina</text><text class="s" x="28" y="156" font-size="14" fill="#AAB4C0">con interacciones construidas en CSS.</text>
+<rect x="28" y="198" width="58" height="25" rx="12.5" fill="#271F1B" stroke="#6A3D29" stroke-width="1"/><text class="m" x="57.0" y="214.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#FFD9A0" letter-spacing=".2">HTML</text><rect x="94" y="198" width="58" height="25" rx="12.5" fill="#271F1B" stroke="#6A3D29" stroke-width="1"/><text class="m" x="123.0" y="214.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#FFD9A0" letter-spacing=".2">CSS</text><rect x="160" y="198" width="93" height="25" rx="12.5" fill="#271F1B" stroke="#6A3D29" stroke-width="1"/><text class="m" x="206.5" y="214.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#FFD9A0" letter-spacing=".2">RESPONSIVE</text><rect x="261.0" y="198" width="58" height="25" rx="12.5" fill="#271F1B" stroke="#6A3D29" stroke-width="1"/><text class="m" x="290.0" y="214.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#FFD9A0" letter-spacing=".2">WEB</text>
+<path d="M381 26V226" stroke="#3D4652" stroke-width="1.2"/>
+<g transform="translate(390 34)">
+      <rect x="0" y="0" width="240" height="179" rx="12" fill="#141B24" stroke="#9D5831" stroke-width="1.5"/>
+      <rect x="0" y="0" width="240" height="24" rx="12" fill="#202833"/><text class="m" x="15" y="16" font-size="9" fill="#FFA114" letter-spacing="1">EL ROBLE</text>
+      <rect x="13" y="37" width="214" height="74" rx="8" fill="#202B35"/>
+      <path d="M26 96C45 47 71 51 93 88C116 50 146 49 172 89C189 61 207 57 217 96" stroke="url(#horizontal)" fill="none" stroke-width="2.1"/>
+      <path d="M30 127H205M30 139H125M30 151H184" stroke="#71808F" stroke-width="2"/>
+      <rect x="13" y="159" width="78" height="12" rx="6" fill="url(#horizontal)"/><text class="m" x="52" y="168" text-anchor="middle" font-size="7.3" fill="#0D1117">VER CARTA</text>
+      <path d="M108 165H227" stroke="#FA6410" stroke-dasharray="3 5"/>
+    </g>
+<rect class="pulse" x="28" y="225" width="6" height="6" rx="3" fill="#FA6410"/><text class="m" x="42" y="231" font-size="8.5" fill="#778391" letter-spacing=".7">ARITZ GONZÁLEZ</text>
 </svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="t d">
+<title id="t">Áreas de interés</title><desc id="d">Software engineering, inteligencia artificial aplicada, sistemas y herramientas agentic.</desc>
+<style>.s{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}.m{font-family:'JetBrains Mono',ui-monospace,Consolas,monospace}@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}.hot{animation:pulse 3.6s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.hot{animation:none}}</style>
+<defs>
+      <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFA114"/><stop offset=".52" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
+      <linearGradient id="horizontal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFA114"/><stop offset=".52" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
+      <linearGradient id="reverse" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#DE1421"/><stop offset=".5" stop-color="#FA6410"/><stop offset="1" stop-color="#FFA114"/></linearGradient>
+      <linearGradient id="background" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121822"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
+      <radialGradient id="heat"><stop offset="0" stop-color="#FA6410" stop-opacity=".30"/><stop offset="1" stop-color="#FA6410" stop-opacity="0"/></radialGradient>
+      <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#222B36" stroke-width="1"/></pattern>
+      <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      <clipPath id="clip"><rect x="1" y="1" width="638" height="250" rx="22"/></clipPath>
+      
+    </defs>
+<rect x="1" y="1" width="1198" height="248" rx="20" fill="url(#background)" stroke="#303946"/>
+<g transform="translate(22 22)">
+  <rect width="277" height="206" rx="15" fill="#171E28" stroke="#5D3827"/><rect width="277" height="3" rx="1.5" fill="url(#horizontal)"/>
+  <g transform="translate(28 28)" fill="none" stroke="#FFA114" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="0" width="52" height="42" rx="7"/><path d="M12 13H40M12 21H34M12 29H28"/><path d="M26 42V55H48"/><circle cx="48" cy="55" r="4" fill="#FA6410" stroke="none"/></g>
+  <text class="m" x="28" y="124" font-size="11" fill="#FFA114" letter-spacing="1.4">01 / FUNDAMENTOS</text>
+  <text class="s" x="28" y="154" font-size="21" font-weight="800" fill="#F2F4F7">Ingeniería de software</text>
+  <text class="s" x="28" y="178" font-size="12.5" fill="#AAB4C0">Arquitectura, integración</text><text class="s" x="28" y="198" font-size="12.5" fill="#AAB4C0">y producto.</text>
+</g>
+<g transform="translate(314 22)">
+  <rect width="277" height="206" rx="15" fill="#171E28" stroke="#5D3827"/><rect width="277" height="3" rx="1.5" fill="url(#horizontal)"/>
+  <g transform="translate(28 26)" fill="none" stroke="#FA6410" stroke-width="2"><circle cx="27" cy="24" r="23"/><circle cx="27" cy="24" r="12"/><path d="M27 0V12M27 36V48M3 24H15M39 24H51M10 7L18 15M36 33L44 41M44 7L36 15M18 33L10 41"/><circle cx="27" cy="24" r="3.5" fill="#FFA114" stroke="none" class="hot"/></g>
+  <text class="m" x="28" y="124" font-size="11" fill="#FFA114" letter-spacing="1.4">02 / MODELOS</text>
+  <text class="s" x="28" y="154" font-size="21" font-weight="800" fill="#F2F4F7">IA aplicada y visión</text>
+  <text class="s" x="28" y="178" font-size="12.5" fill="#AAB4C0">Modelos, embeddings</text><text class="s" x="28" y="198" font-size="12.5" fill="#AAB4C0">y búsqueda visual.</text>
+</g>
+<g transform="translate(606 22)">
+  <rect width="277" height="206" rx="15" fill="#171E28" stroke="#5D3827"/><rect width="277" height="3" rx="1.5" fill="url(#horizontal)"/>
+  <g transform="translate(28 25)" fill="none" stroke="#FFA114" stroke-width="2" stroke-linejoin="round"><rect x="0" y="0" width="52" height="48" rx="8"/><circle cx="26" cy="24" r="7" fill="#FA6410" stroke="none"/><path d="M26 0V17M26 31V48M0 24H19M33 24H52M7 7L20 19M45 7L32 19M7 41L20 29M45 41L32 29"/><circle cx="26" cy="24" r="16" stroke-dasharray="3 5" class="hot"/></g>
+  <text class="m" x="28" y="124" font-size="11" fill="#FFA114" letter-spacing="1.4">03 / ORQUESTACIÓN</text>
+  <text class="s" x="28" y="154" font-size="21" font-weight="800" fill="#F2F4F7">Sistemas con agentes</text>
+  <text class="s" x="28" y="178" font-size="12.5" fill="#AAB4C0">Agentes, herramientas</text><text class="s" x="28" y="198" font-size="12.5" fill="#AAB4C0">y flujos verificables.</text>
+</g>
+<g transform="translate(898 22)">
+  <rect width="277" height="206" rx="15" fill="#171E28" stroke="#5D3827"/><rect width="277" height="3" rx="1.5" fill="url(#horizontal)"/>
+  <g transform="translate(28 25)" fill="none" stroke="#FA6410" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M0 12H20L31 0H54M0 36H20L31 48H54"/><circle cx="0" cy="12" r="4" fill="#FFA114"/><circle cx="0" cy="36" r="4" fill="#FFA114"/><rect x="20" y="12" width="30" height="24" rx="5" fill="#0D1117"/><path d="M27 20H43M27 27H39"/></g>
+  <text class="m" x="28" y="124" font-size="11" fill="#FFA114" letter-spacing="1.4">04 / CONEXIONES</text>
+  <text class="s" x="28" y="154" font-size="21" font-weight="800" fill="#F2F4F7">Sistemas y datos</text>
+  <text class="s" x="28" y="178" font-size="12.5" fill="#AAB4C0">Servicios, persistencia</text><text class="s" x="28" y="198" font-size="12.5" fill="#AAB4C0">y comunicación.</text>
+</g>
+</svg>

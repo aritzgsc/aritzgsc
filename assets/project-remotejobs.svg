@@ -1,32 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280" role="img" aria-labelledby="t d">
-<title id="t">Remote Jobs</title><desc id="d">ACADEMIC · TEAM PROJECT. A Django prototype for junior roles with combined search and profile tools. Technical illustration.</desc>
-<style>
-  .bg{fill:#101610}.panel{fill:#172119;stroke:#304034;stroke-width:1.5}
-  .title{fill:#F1F0E8;font:700 29px 'DejaVu Sans',Arial,sans-serif;letter-spacing:-.7px}
-  .kicker{fill:#D5FF65;font:700 11px 'DejaVu Sans Mono',monospace;letter-spacing:2px}
-  .body{fill:#B7C2B8;font:14px 'DejaVu Sans',Arial,sans-serif}
-  .muted{fill:#829087;font:11px 'DejaVu Sans Mono',monospace;letter-spacing:.7px}
-  .tag{fill:#1E2D22;stroke:#425540;stroke-width:1}.tagtext{fill:#8ECFB5;font:10px 'DejaVu Sans Mono',monospace}
-  .wire{fill:none;stroke:#8ECFB5;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;opacity:.72}
-  .wire2{fill:none;stroke:#D5FF65;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
-  .node{fill:#D5FF65}.node2{fill:#8ECFB5}
-</style>
-<rect class="bg" width="640" height="280" rx="20"/>
-<rect class="panel" x="1" y="1" width="638" height="278" rx="19"/>
-<text class="kicker" x="30" y="35">04  /  ACADEMIC · TEAM PROJECT</text>
-<text class="title" x="30" y="91">Remote Jobs</text>
-<text class="body" x="30" y="148">A Django prototype for junior roles</text><text class="body" x="30" y="171">with combined search and profile tools.</text>
-<rect class="tag" x="30" y="222" width="62" height="23" rx="11.5"/><text class="tagtext" x="40" y="237">PYTHON</text><rect class="tag" x="100" y="222" width="62" height="23" rx="11.5"/><text class="tagtext" x="110" y="237">DJANGO</text><rect class="tag" x="170" y="222" width="62" height="23" rx="11.5"/><text class="tagtext" x="180" y="237">SQLITE</text><rect class="tag" x="240" y="222" width="90" height="23" rx="11.5"/><text class="tagtext" x="250" y="237">HTML / CSS</text>
-<path d="M390 24 V256" stroke="#344338" stroke-width="1"/>
-<g transform="translate(398 28)">
-<rect x="13" y="18" width="224" height="190" rx="12" fill="#111A13" stroke="#425540"/>
-<rect x="13" y="18" width="224" height="31" rx="12" fill="#1E2D22"/><circle cx="28" cy="33" r="3" fill="#D5FF65"/><circle cx="39" cy="33" r="3" fill="#8ECFB5"/><circle cx="50" cy="33" r="3" fill="#829087"/>
-<rect x="27" y="62" width="61" height="131" rx="6" fill="#1E2D22" stroke="#344338"/>
-<g fill="#8ECFB5" font-family="DejaVu Sans Mono" font-size="8"><text x="36" y="79">FILTERS</text><text x="36" y="99">ROLE</text><text x="36" y="121">SECTOR</text><text x="36" y="143">SKILL</text><text x="36" y="165">SALARY</text></g>
-<g fill="none" stroke="#D5FF65" stroke-width="1"><rect x="36" y="105" width="6" height="6" rx="1"/><rect x="36" y="127" width="6" height="6" rx="1"/><rect x="36" y="149" width="6" height="6" rx="1"/></g>
-<g><rect x="101" y="62" width="121" height="37" rx="6" fill="#1E2D22" stroke="#425540"/><rect x="101" y="107" width="121" height="37" rx="6" fill="#1E2D22" stroke="#425540"/><rect x="101" y="152" width="121" height="37" rx="6" fill="#1E2D22" stroke="#425540"/>
-<g fill="#F1F0E8" font-family="DejaVu Sans" font-size="9"><text x="110" y="77">Junior Python dev</text><text x="110" y="122">Web engineering</text><text x="110" y="167">Backend intern</text></g>
-<g fill="#8ECFB5" font-family="DejaVu Sans Mono" font-size="7"><text x="110" y="90">REMOTE · FULL-TIME</text><text x="110" y="135">HYBRID · INTERNSHIP</text><text x="110" y="180">REMOTE · INTERNSHIP</text></g></g>
-</g>
-<text class="muted" x="30" y="265">ARITZ GONZÁLEZ  ·  BUILD WITH INTENT</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="252" viewBox="0 0 640 252" role="img" aria-labelledby="t d">
+<title id="t">Remote Jobs</title><desc id="d">ACADÉMICO · EQUIPO. Plataforma Django para explorar empleo junior y prácticas.</desc>
+<style>.s{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}.m{font-family:'JetBrains Mono',ui-monospace,Consolas,monospace}@keyframes beat{0%,100%{opacity:.45}50%{opacity:1}}.pulse{animation:beat 3.8s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.pulse{animation:none}}</style>
+<defs>
+      <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFA114"/><stop offset=".52" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
+      <linearGradient id="horizontal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFA114"/><stop offset=".52" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
+      <linearGradient id="reverse" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#DE1421"/><stop offset=".5" stop-color="#FA6410"/><stop offset="1" stop-color="#FFA114"/></linearGradient>
+      <linearGradient id="background" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121822"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
+      <radialGradient id="heat"><stop offset="0" stop-color="#FA6410" stop-opacity=".30"/><stop offset="1" stop-color="#FA6410" stop-opacity="0"/></radialGradient>
+      <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#222B36" stroke-width="1"/></pattern>
+      <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      <clipPath id="clip"><rect x="1" y="1" width="638" height="250" rx="22"/></clipPath>
+      
+    </defs>
+<g clip-path="url(#clip)"><rect width="640" height="252" fill="url(#background)"/><rect width="640" height="252" fill="url(#grid)" opacity=".58"/><ellipse cx="570" cy="70" rx="170" ry="150" fill="url(#heat)" opacity=".45"/></g>
+<rect x="1" y="1" width="638" height="250" rx="22" fill="none" stroke="#5A3828" stroke-width="1.6"/>
+<path d="M22 28H54" stroke="url(#horizontal)" stroke-width="3" stroke-linecap="round"/>
+<text class="m" x="28" y="54" font-size="10.5" font-weight="700" fill="#FFA114" letter-spacing="1.4">04 / ACADÉMICO · EQUIPO</text>
+<text class="s" x="28" y="98" font-size="27" font-weight="850" fill="#F2F4F7" letter-spacing="-.5">Remote Jobs</text>
+<text class="s" x="28" y="135" font-size="14" fill="#AAB4C0">Plataforma Django para explorar</text><text class="s" x="28" y="156" font-size="14" fill="#AAB4C0">empleo junior y prácticas.</text>
+<rect x="28" y="198" width="65" height="25" rx="12.5" fill="#271F1B" stroke="#6A3D29" stroke-width="1"/><text class="m" x="60.3" y="214.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#FFD9A0" letter-spacing=".2">PYTHON</text><rect x="100.6" y="198" width="65" height="25" rx="12.5" fill="#271F1B" stroke="#6A3D29" stroke-width="1"/><text class="m" x="132.9" y="214.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#FFD9A0" letter-spacing=".2">DJANGO</text><rect x="173.2" y="198" width="65" height="25" rx="12.5" fill="#271F1B" stroke="#6A3D29" stroke-width="1"/><text class="m" x="205.5" y="214.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#FFD9A0" letter-spacing=".2">SQLITE</text><rect x="245.79999999999998" y="198" width="93" height="25" rx="12.5" fill="#271F1B" stroke="#6A3D29" stroke-width="1"/><text class="m" x="292.3" y="214.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#FFD9A0" letter-spacing=".2">HTML / CSS</text>
+<path d="M381 26V226" stroke="#3D4652" stroke-width="1.2"/>
+<g transform="translate(390 37)">
+      <rect x="0" y="0" width="250" height="180" rx="13" fill="#141B24" stroke="#9B5B34" stroke-width="1.5"/>
+      <rect x="0" y="0" width="250" height="25" rx="13" fill="#202833"/><circle cx="14" cy="12.5" r="3" fill="#FFA114"/><circle cx="25" cy="12.5" r="3" fill="#FA6410"/><circle cx="36" cy="12.5" r="3" fill="#DE1421"/>
+      <rect x="13" y="39" width="58" height="126" rx="7" fill="#1C2631" stroke="#3D4A58"/>
+      <g class="m" fill="#AAB4C0" font-size="8"><text x="23" y="55">FILTROS</text><text x="23" y="78">ROL</text><text x="23" y="100">SECTOR</text><text x="23" y="122">SKILL</text><text x="23" y="144">SALARIO</text></g>
+      <g fill="none" stroke="#FA6410" stroke-width="1.5"><rect x="22" y="62" width="5" height="5"/><rect x="22" y="84" width="5" height="5"/><rect x="22" y="106" width="5" height="5"/><rect x="22" y="128" width="5" height="5"/></g>
+      <g fill="#202A35" stroke="#46515D"><rect x="83" y="39" width="153" height="35" rx="6"/><rect x="83" y="81" width="153" height="35" rx="6"/><rect x="83" y="123" width="153" height="35" rx="6"/></g>
+      <g class="s" fill="#F2F4F7" font-size="10"><text x="94" y="54">Junior Python developer</text><text x="94" y="96">Web engineering intern</text><text x="94" y="138">Backend trainee</text></g>
+      <g class="m" fill="#FFA114" font-size="7.5"><text x="94" y="66">REMOTE · FULL TIME</text><text x="94" y="108">HYBRID · INTERNSHIP</text><text x="94" y="150">REMOTE · INTERNSHIP</text></g>
+    </g>
+<rect class="pulse" x="28" y="225" width="6" height="6" rx="3" fill="#FA6410"/><text class="m" x="42" y="231" font-size="8.5" fill="#778391" letter-spacing=".7">ARITZ GONZÁLEZ</text>
 </svg>

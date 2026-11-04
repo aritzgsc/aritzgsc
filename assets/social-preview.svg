@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Aritz González · Software engineering, applied AI and agentic systems.">
+<defs>
+      <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFA114"/><stop offset=".52" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
+      <linearGradient id="horizontal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFA114"/><stop offset=".52" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
+      <linearGradient id="reverse" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#DE1421"/><stop offset=".5" stop-color="#FA6410"/><stop offset="1" stop-color="#FFA114"/></linearGradient>
+      <linearGradient id="background" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121822"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
+      <radialGradient id="heat"><stop offset="0" stop-color="#FA6410" stop-opacity=".30"/><stop offset="1" stop-color="#FA6410" stop-opacity="0"/></radialGradient>
+      <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#222B36" stroke-width="1"/></pattern>
+      <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      <clipPath id="clip"><rect x="1" y="1" width="638" height="250" rx="22"/></clipPath>
+      
+    </defs>
+<rect width="1280" height="640" fill="url(#background)"/><rect width="1280" height="640" fill="url(#grid)" opacity=".8"/><ellipse cx="1020" cy="295" rx="390" ry="360" fill="url(#heat)"/>
+<path d="M0 138H170L220 188H330M1280 118H1130L1080 168H960M0 500H120L170 450H290M1280 490H1120L1080 450H960" fill="none" stroke="url(#horizontal)" stroke-width="2" opacity=".8"/>
+<rect x="42" y="42" width="1196" height="556" rx="28" fill="none" stroke="#3C4652" stroke-width="2"/>
+<text x="100" y="150" font-family="'JetBrains Mono',monospace" font-size="20" fill="#FFA114" letter-spacing="4">INGENIERÍA / IA / SISTEMAS</text>
+<text x="95" y="310" font-family="Inter,Arial,sans-serif" font-size="100" font-weight="850" fill="#F2F4F7" letter-spacing="-3">ARITZ</text>
+<text x="95" y="420" font-family="Inter,Arial,sans-serif" font-size="100" font-weight="850" fill="#F2F4F7" letter-spacing="-3">GONZÁLEZ<tspan fill="#FFA114">.</tspan></text>
+<rect x="100" y="462" width="145" height="7" rx="3.5" fill="url(#horizontal)"/>
+<text x="100" y="530" font-family="Inter,Arial,sans-serif" font-size="28" fill="#AAB4C0">Ideas claras. Sistemas que funcionan.</text>
+<g transform="translate(1010 330)"><circle r="155" fill="none" stroke="#52606D" stroke-dasharray="4 10" stroke-width="2"/><circle r="112" fill="none" stroke="url(#horizontal)" stroke-width="3"/><circle r="58" fill="#171E28" stroke="url(#horizontal)" stroke-width="4"/><path d="M0 -33C-20 -10 -17 9 0 29C19 9 19 -10 0 -33Z" fill="url(#flame)"/><circle r="6" fill="#FFD9A0"/></g>
+<text x="1180" y="563" text-anchor="end" font-family="'JetBrains Mono',monospace" font-size="14" fill="#778391" letter-spacing="2">CONSTRUIR · CONECTAR · VERIFICAR</text>
+</svg>
