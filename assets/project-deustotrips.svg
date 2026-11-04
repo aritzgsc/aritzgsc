@@ -1,33 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="252" viewBox="0 0 640 252" role="img" aria-labelledby="t d">
-<title id="t">DeustoTrips</title><desc id="d">ACADÉMICO · EQUIPO. Aplicación de escritorio para gestionar viajes y alojamientos con MariaDB.</desc>
-<style>.s{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}.m{font-family:'JetBrains Mono',ui-monospace,Consolas,monospace}@keyframes beat{0%,100%{opacity:.45}50%{opacity:1}}.pulse{animation:beat 3.8s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.pulse{animation:none}}</style>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320" role="img" aria-labelledby="title desc">
+<title id="title">DeustoTrips: cliente de escritorio Java Swing conectado a una base de datos MariaDB para gestionar viajes, alojamientos y reservas.</title><desc id="desc">DeustoTrips: cliente de escritorio Java Swing conectado a una base de datos MariaDB para gestionar viajes, alojamientos y reservas.</desc>
 <defs>
-      <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFA114"/><stop offset=".52" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
-      <linearGradient id="horizontal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFA114"/><stop offset=".52" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
-      <linearGradient id="reverse" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#DE1421"/><stop offset=".5" stop-color="#FA6410"/><stop offset="1" stop-color="#FFA114"/></linearGradient>
-      <linearGradient id="background" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121822"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
-      <radialGradient id="heat"><stop offset="0" stop-color="#FA6410" stop-opacity=".30"/><stop offset="1" stop-color="#FA6410" stop-opacity="0"/></radialGradient>
-      <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#222B36" stroke-width="1"/></pattern>
-      <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-      <clipPath id="clip"><rect x="1" y="1" width="638" height="250" rx="22"/></clipPath>
-      
-    </defs>
-<g clip-path="url(#clip)"><rect width="640" height="252" fill="url(#background)"/><rect width="640" height="252" fill="url(#grid)" opacity=".58"/><ellipse cx="570" cy="70" rx="170" ry="150" fill="url(#heat)" opacity=".45"/></g>
-<rect x="1" y="1" width="638" height="250" rx="22" fill="none" stroke="#5A3828" stroke-width="1.6"/>
-<path d="M22 28H54" stroke="url(#horizontal)" stroke-width="3" stroke-linecap="round"/>
-<text class="m" x="28" y="54" font-size="10.5" font-weight="700" fill="#FFA114" letter-spacing="1.4">05 / ACADÉMICO · EQUIPO</text>
-<text class="s" x="28" y="98" font-size="27" font-weight="850" fill="#F2F4F7" letter-spacing="-.5">DeustoTrips</text>
-<text class="s" x="28" y="135" font-size="14" fill="#AAB4C0">Aplicación de escritorio para gestionar</text><text class="s" x="28" y="156" font-size="14" fill="#AAB4C0">viajes y alojamientos con MariaDB.</text>
-<rect x="28" y="198" width="58" height="25" rx="12.5" fill="#271F1B" stroke="#6A3D29" stroke-width="1"/><text class="m" x="57.0" y="214.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#FFD9A0" letter-spacing=".2">JAVA</text><rect x="94" y="198" width="58" height="25" rx="12.5" fill="#271F1B" stroke="#6A3D29" stroke-width="1"/><text class="m" x="123.0" y="214.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#FFD9A0" letter-spacing=".2">SWING</text><rect x="160" y="198" width="72" height="25" rx="12.5" fill="#271F1B" stroke="#6A3D29" stroke-width="1"/><text class="m" x="195.8" y="214.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#FFD9A0" letter-spacing=".2">MARIADB</text><rect x="239.7" y="198" width="58" height="25" rx="12.5" fill="#271F1B" stroke="#6A3D29" stroke-width="1"/><text class="m" x="268.7" y="214.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#FFD9A0" letter-spacing=".2">SQL</text>
-<path d="M381 26V226" stroke="#3D4652" stroke-width="1.2"/>
-<g transform="translate(390 37)">
-      <rect x="0" y="0" width="248" height="144" rx="12" fill="#141B24" stroke="#B56538" stroke-width="1.5"/>
-      <rect x="0" y="0" width="248" height="23" rx="12" fill="#202833"/><circle cx="14" cy="11.5" r="3" fill="#FFA114"/><circle cx="25" cy="11.5" r="3" fill="#FA6410"/>
-      <rect x="14" y="38" width="92" height="89" rx="7" fill="#1C2631" stroke="#3D4A58"/>
-      <path d="M25 105L46 82L62 93L88 59" fill="none" stroke="url(#horizontal)" stroke-width="2.5"/><circle cx="88" cy="59" r="4" fill="#FFA114"/>
-      <g fill="#222C37" stroke="#46515D"><rect x="119" y="38" width="115" height="24" rx="6"/><rect x="119" y="70" width="115" height="24" rx="6"/><rect x="119" y="102" width="115" height="24" rx="6"/></g>
-      <g class="m" fill="#FFD9A0" font-size="9"><text x="130" y="53">VIAJES</text><text x="130" y="85">ESTANCIAS</text><text x="130" y="117">RESERVAS</text></g>
-      <path d="M124 146V161H224V146" fill="none" stroke="url(#horizontal)" stroke-width="1.8"/><ellipse cx="174" cy="161" rx="50" ry="12" fill="#201D1B" stroke="#FA6410" stroke-width="1.5"/><text class="m" x="174" y="164" text-anchor="middle" font-size="8.5" fill="#FFA114">MARIADB</text>
-    </g>
-<rect class="pulse" x="28" y="225" width="6" height="6" rx="3" fill="#FA6410"/><text class="m" x="42" y="231" font-size="8.5" fill="#778391" letter-spacing=".7">ARITZ GONZÁLEZ</text>
-</svg>
+ <linearGradient id="fire" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFA114"/><stop offset=".55" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
+ <linearGradient id="fireV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFA114"/><stop offset=".6" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121822"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
+ <radialGradient id="glow"><stop offset="0" stop-color="#FA6410" stop-opacity=".22"/><stop offset="1" stop-color="#FA6410" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#28313D" stroke-width="1"/></pattern>
+ <filter id="soft"><feGaussianBlur stdDeviation="12"/></filter>
+ 
+</defs>
+<style>
+.s{font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Arial,sans-serif}.m{font-family:'SFMono-Regular',Consolas,monospace}
+@keyframes dash{to{stroke-dashoffset:-120}}@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes blink{0%,48%,100%{opacity:1}50%{opacity:.3}}@keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes glow{0%,100%{opacity:.45}50%{opacity:.9}}@keyframes orbit{to{transform:rotate(360deg)}}
+.trace{stroke-dasharray:5 9;animation:dash 9s linear infinite}.pulse{animation:pulse 3s ease-in-out infinite}.blink{animation:blink 2.2s steps(2,end) infinite}.float{animation:drift 7s ease-in-out infinite}.glowing{animation:glow 4s ease-in-out infinite}
+
+@media (prefers-reduced-motion:reduce){.trace,.pulse,.blink,.float,.glowing{animation:none!important}}
+</style><rect width="720" height="320" rx="18" fill="url(#bg)"/><rect width="720" height="320" rx="18" fill="url(#grid)" opacity=".55"/><ellipse cx="590.4" cy="76.8" rx="172.79999999999998" ry="176.0" fill="url(#glow)" filter="url(#soft)"/><rect x="1" y="1" width="718" height="318" rx="17" fill="none" stroke="#46515F" stroke-opacity=".5"/><path d="M430 24V296" stroke="#3B4654" stroke-width="1" opacity=".8"/><path d="M28 29H68" stroke="url(#fire)" stroke-width="3" stroke-linecap="round"/><text x="30" y="53" font-size="9" fill="#FFA114" font-weight="700" class="m" letter-spacing="1.8">05 / ACADEMIC · TEAM</text><text x="30" y="103" font-size="29" fill="#F2F4F7" font-weight="760" class="s" letter-spacing="-.6">DeustoTrips</text><text x="31" y="135" font-size="13" fill="#AAB4C0" font-weight="450" class="s">Aplicación Java de escritorio para gestionar viajes</text><text x="31" y="155" font-size="13" fill="#AAB4C0" font-weight="450" class="s">y alojamientos con persistencia MariaDB.</text><rect x="30" y="220" width="54" height="23" rx="11.5" fill="#1B222C" stroke="#FFA114" stroke-opacity=".48"/><circle cx="40" cy="231.5" r="2.2" fill="#FFA114"/><text x="48" y="235" font-size="8.2" fill="#F5C77F" font-weight="700" letter-spacing=".6" class="m">JAVA</text><rect x="92" y="220" width="62" height="23" rx="11.5" fill="#1B222C" stroke="#FFA114" stroke-opacity=".48"/><circle cx="102" cy="231.5" r="2.2" fill="#FFA114"/><text x="110" y="235" font-size="8.2" fill="#F5C77F" font-weight="700" letter-spacing=".6" class="m">SWING</text><rect x="162" y="220" width="78" height="23" rx="11.5" fill="#1B222C" stroke="#FFA114" stroke-opacity=".48"/><circle cx="172" cy="231.5" r="2.2" fill="#FFA114"/><text x="180" y="235" font-size="8.2" fill="#F5C77F" font-weight="700" letter-spacing=".6" class="m">MARIADB</text><rect x="248" y="220" width="48" height="23" rx="11.5" fill="#1B222C" stroke="#FFA114" stroke-opacity=".48"/><circle cx="258" cy="231.5" r="2.2" fill="#FFA114"/><text x="266" y="235" font-size="8.2" fill="#F5C77F" font-weight="700" letter-spacing=".6" class="m">SQL</text><text x="31" y="302" font-size="7.3" fill="#748190" font-weight="600" class="m" letter-spacing="1">ARITZ GONZÁLEZ  /  PERSONAL &amp; ACADEMIC WORK</text><g transform="translate(448 65) scale(.76 .90)">
+<rect x="10" y="28" width="136" height="112" rx="10" fill="#151E29" stroke="#FFA114" stroke-width="1.6"/><rect x="10" y="28" width="136" height="18" rx="8" fill="#28313D"/><circle cx="23" cy="37" r="2.5" fill="#DE1421"/><circle cx="32" cy="37" r="2.5" fill="#FA6410"/><circle cx="41" cy="37" r="2.5" fill="#FFA114"/><rect x="25" y="59" width="106" height="20" rx="4" fill="#202A37" stroke="#46515F"/><rect x="25" y="86" width="48" height="38" rx="4" fill="#202A37" stroke="#46515F"/><rect x="82" y="86" width="49" height="38" rx="4" fill="#202A37" stroke="#46515F"/><path d="M31 66h50M31 72h31M88 94h35M88 101h27" stroke="#AAB4C0" stroke-width="2" stroke-linecap="round" opacity=".7"/><text x="78" y="158" class="m" text-anchor="middle" font-size="8" fill="#FFA114">JAVA SWING CLIENT</text>
+<path d="M147 84H205" stroke="#FA6410" stroke-width="2"/><path d="M197 78l8 6-8 6" stroke="#FA6410" fill="none" stroke-width="2"/><path d="M205 94H147" stroke="#46515F" stroke-width="1.2" stroke-dasharray="3 5"/>
+<ellipse cx="282" cy="63" rx="49" ry="16" fill="#151E29" stroke="#FFA114" stroke-width="1.7"/><path d="M233 63v75c0 22 98 22 98 0V63M233 89c0 22 98 22 98 0M233 114c0 22 98 22 98 0" fill="#151E29" stroke="#FFA114" stroke-width="1.5"/><text x="282" y="69" class="m" text-anchor="middle" font-size="9" fill="#F2F4F7">MariaDB</text><text x="282" y="165" class="m" text-anchor="middle" font-size="8" fill="#AAB4C0">CENTRAL DATA</text>
+<text x="178" y="226" class="m" text-anchor="middle" font-size="8" fill="#FFA114">JAVA CLIENT ↔ MARIADB SERVER</text>
+</g></svg>

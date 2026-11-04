@@ -1,23 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Aritz González · Software engineering, applied AI and agentic systems.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">Aritz González — ingeniería de software, IA aplicada y sistemas con agentes.</title><desc id="desc">Aritz González — ingeniería de software, IA aplicada y sistemas con agentes.</desc>
 <defs>
-      <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFA114"/><stop offset=".52" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
-      <linearGradient id="horizontal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFA114"/><stop offset=".52" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
-      <linearGradient id="reverse" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#DE1421"/><stop offset=".5" stop-color="#FA6410"/><stop offset="1" stop-color="#FFA114"/></linearGradient>
-      <linearGradient id="background" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121822"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
-      <radialGradient id="heat"><stop offset="0" stop-color="#FA6410" stop-opacity=".30"/><stop offset="1" stop-color="#FA6410" stop-opacity="0"/></radialGradient>
-      <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#222B36" stroke-width="1"/></pattern>
-      <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-      <clipPath id="clip"><rect x="1" y="1" width="638" height="250" rx="22"/></clipPath>
-      
-    </defs>
-<rect width="1280" height="640" fill="url(#background)"/><rect width="1280" height="640" fill="url(#grid)" opacity=".8"/><ellipse cx="1020" cy="295" rx="390" ry="360" fill="url(#heat)"/>
-<path d="M0 138H170L220 188H330M1280 118H1130L1080 168H960M0 500H120L170 450H290M1280 490H1120L1080 450H960" fill="none" stroke="url(#horizontal)" stroke-width="2" opacity=".8"/>
-<rect x="42" y="42" width="1196" height="556" rx="28" fill="none" stroke="#3C4652" stroke-width="2"/>
-<text x="100" y="150" font-family="'JetBrains Mono',monospace" font-size="20" fill="#FFA114" letter-spacing="4">INGENIERÍA / IA / SISTEMAS</text>
-<text x="95" y="310" font-family="Inter,Arial,sans-serif" font-size="100" font-weight="850" fill="#F2F4F7" letter-spacing="-3">ARITZ</text>
-<text x="95" y="420" font-family="Inter,Arial,sans-serif" font-size="100" font-weight="850" fill="#F2F4F7" letter-spacing="-3">GONZÁLEZ<tspan fill="#FFA114">.</tspan></text>
-<rect x="100" y="462" width="145" height="7" rx="3.5" fill="url(#horizontal)"/>
-<text x="100" y="530" font-family="Inter,Arial,sans-serif" font-size="28" fill="#AAB4C0">Entender el sistema. Construir con criterio.</text>
-<g transform="translate(1010 330)"><circle r="155" fill="none" stroke="#52606D" stroke-dasharray="4 10" stroke-width="2"/><circle r="112" fill="none" stroke="url(#horizontal)" stroke-width="3"/><circle r="58" fill="#171E28" stroke="url(#horizontal)" stroke-width="4"/><path d="M0 -33C-20 -10 -17 9 0 29C19 9 19 -10 0 -33Z" fill="url(#flame)"/><circle r="6" fill="#FFD9A0"/></g>
-<text x="1180" y="563" text-anchor="end" font-family="'JetBrains Mono',monospace" font-size="14" fill="#778391" letter-spacing="2">CONSTRUIR · CONECTAR · VERIFICAR</text>
-</svg>
+ <linearGradient id="fire" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFA114"/><stop offset=".55" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
+ <linearGradient id="fireV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFA114"/><stop offset=".6" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121822"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
+ <radialGradient id="glow"><stop offset="0" stop-color="#FA6410" stop-opacity=".22"/><stop offset="1" stop-color="#FA6410" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#28313D" stroke-width="1"/></pattern>
+ <filter id="soft"><feGaussianBlur stdDeviation="12"/></filter>
+ 
+</defs>
+<style>
+.s{font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Arial,sans-serif}.m{font-family:'SFMono-Regular',Consolas,monospace}
+@keyframes dash{to{stroke-dashoffset:-120}}@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes blink{0%,48%,100%{opacity:1}50%{opacity:.3}}@keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes glow{0%,100%{opacity:.45}50%{opacity:.9}}@keyframes orbit{to{transform:rotate(360deg)}}
+.trace{stroke-dasharray:5 9;animation:dash 9s linear infinite}.pulse{animation:pulse 3s ease-in-out infinite}.blink{animation:blink 2.2s steps(2,end) infinite}.float{animation:drift 7s ease-in-out infinite}.glowing{animation:glow 4s ease-in-out infinite}
+
+@media (prefers-reduced-motion:reduce){.trace,.pulse,.blink,.float,.glowing{animation:none!important}}
+</style><rect width="1200" height="630" rx="26" fill="url(#bg)"/><rect width="1200" height="630" rx="26" fill="url(#grid)" opacity=".55"/><ellipse cx="983.9999999999999" cy="151.2" rx="288.0" ry="346.5" fill="url(#glow)" filter="url(#soft)"/><rect x="1" y="1" width="1198" height="628" rx="25" fill="none" stroke="#46515F" stroke-opacity=".5"/><path d="M40 70H240L282 28H460M40 560H210L250 520H470M1160 90H1000L955 135H800" fill="none" stroke="url(#fire)" stroke-width="2" class="trace"/><text x="86" y="168" font-size="13" fill="#FFA114" font-weight="700" class="m" letter-spacing="2">SOFTWARE ENGINEERING / APPLIED AI / AGENTIC SYSTEMS</text><text x="86" y="285" font-size="92" fill="#F2F4F7" font-weight="780" class="s" letter-spacing="-3">ARITZ</text><text x="86" y="390" font-size="92" fill="#F2F4F7" font-weight="780" class="s" letter-spacing="-3">GONZÁLEZ</text><rect x="87" y="419" width="190" height="5" rx="2.5" fill="url(#fire)"/><text x="87" y="478" font-size="26" fill="#AAB4C0" font-weight="500" class="s">Entender el sistema. Construir con criterio.</text><g transform="translate(805 185)"><circle cx="145" cy="120" r="118" fill="none" stroke="#354151" stroke-width="1.2" stroke-dasharray="2 9" class="trace"/><circle cx="145" cy="120" r="85" fill="none" stroke="#FA6410" stroke-opacity=".45"/><circle cx="145" cy="120" r="49" fill="#151E29" stroke="url(#fire)" stroke-width="3"/><circle cx="145" cy="120" r="11" fill="url(#fire)" class="pulse"/><path d="M145 71V8M145 169v63M96 120H32M194 120h64M110 85L67 42M180 155l43 43M180 85l43-43M110 155l-43 43" stroke="url(#fire)" stroke-width="2"/><circle cx="145" cy="8" r="8" fill="#151E29" stroke="#FFA114" stroke-width="2"/><circle cx="145" cy="232" r="8" fill="#151E29" stroke="#DE1421" stroke-width="2"/><circle cx="32" cy="120" r="8" fill="#151E29" stroke="#FA6410" stroke-width="2"/><circle cx="258" cy="120" r="8" fill="#151E29" stroke="#FFA114" stroke-width="2"/><circle cx="67" cy="42" r="6" fill="#151E29" stroke="#FFA114"/><circle cx="223" cy="42" r="6" fill="#151E29" stroke="#FA6410"/><circle cx="67" cy="198" r="6" fill="#151E29" stroke="#DE1421"/><circle cx="223" cy="198" r="6" fill="#151E29" stroke="#FFA114"/></g><text x="87" y="575" font-size="9" fill="#748190" font-weight="600" class="m" letter-spacing="1.5">BILBAO · UNIVERSIDAD DE DEUSTO</text></svg>

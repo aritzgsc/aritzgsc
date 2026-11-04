@@ -1,35 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="252" viewBox="0 0 640 252" role="img" aria-labelledby="t d">
-<title id="t">IKEA App</title><desc id="d">ACADÉMICO · EQUIPO. Reconocimiento visual de mobiliario con una arquitectura híbrida de IA.</desc>
-<style>.s{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}.m{font-family:'JetBrains Mono',ui-monospace,Consolas,monospace}@keyframes beat{0%,100%{opacity:.45}50%{opacity:1}}.pulse{animation:beat 3.8s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.pulse{animation:none}}</style>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320" role="img" aria-labelledby="title desc">
+<title id="title">IKEA App: captura móvil, reconocimiento remoto con Gemini y ruta local YOLO-World, OpenCLIP y FAISS para búsqueda vectorial.</title><desc id="desc">IKEA App: captura móvil, reconocimiento remoto con Gemini y ruta local YOLO-World, OpenCLIP y FAISS para búsqueda vectorial.</desc>
 <defs>
-      <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFA114"/><stop offset=".52" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
-      <linearGradient id="horizontal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFA114"/><stop offset=".52" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
-      <linearGradient id="reverse" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#DE1421"/><stop offset=".5" stop-color="#FA6410"/><stop offset="1" stop-color="#FFA114"/></linearGradient>
-      <linearGradient id="background" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121822"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
-      <radialGradient id="heat"><stop offset="0" stop-color="#FA6410" stop-opacity=".30"/><stop offset="1" stop-color="#FA6410" stop-opacity="0"/></radialGradient>
-      <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#222B36" stroke-width="1"/></pattern>
-      <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-      <clipPath id="clip"><rect x="1" y="1" width="638" height="250" rx="22"/></clipPath>
-      
-    </defs>
-<g clip-path="url(#clip)"><rect width="640" height="252" fill="url(#background)"/><rect width="640" height="252" fill="url(#grid)" opacity=".58"/><ellipse cx="570" cy="70" rx="170" ry="150" fill="url(#heat)" opacity=".45"/></g>
-<rect x="1" y="1" width="638" height="250" rx="22" fill="none" stroke="#5A3828" stroke-width="1.6"/>
-<path d="M22 28H54" stroke="url(#horizontal)" stroke-width="3" stroke-linecap="round"/>
-<text class="m" x="28" y="54" font-size="10.5" font-weight="700" fill="#FFA114" letter-spacing="1.4">02 / ACADÉMICO · EQUIPO</text>
-<text class="s" x="28" y="98" font-size="27" font-weight="850" fill="#F2F4F7" letter-spacing="-.5">IKEA App</text>
-<text class="s" x="28" y="135" font-size="14" fill="#AAB4C0">Reconocimiento visual de mobiliario</text><text class="s" x="28" y="156" font-size="14" fill="#AAB4C0">con una arquitectura híbrida de IA.</text>
-<rect x="28" y="198" width="65" height="25" rx="12.5" fill="#271F1B" stroke="#6A3D29" stroke-width="1"/><text class="m" x="60.3" y="214.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#FFD9A0" letter-spacing=".2">PYTHON</text><rect x="100.6" y="198" width="65" height="25" rx="12.5" fill="#271F1B" stroke="#6A3D29" stroke-width="1"/><text class="m" x="132.9" y="214.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#FFD9A0" letter-spacing=".2">GEMINI</text><rect x="173.2" y="198" width="79" height="25" rx="12.5" fill="#271F1B" stroke="#6A3D29" stroke-width="1"/><text class="m" x="212.6" y="214.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#FFD9A0" letter-spacing=".2">OPENCLIP</text><rect x="260.0" y="198" width="58" height="25" rx="12.5" fill="#271F1B" stroke="#6A3D29" stroke-width="1"/><text class="m" x="289.0" y="214.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#FFD9A0" letter-spacing=".2">FAISS</text>
-<path d="M381 26V226" stroke="#3D4652" stroke-width="1.2"/>
-<g transform="translate(410 34)">
-      <rect x="0" y="8" width="86" height="166" rx="15" fill="#171E28" stroke="#B85D2F" stroke-width="1.6"/>
-      <rect x="8" y="21" width="70" height="125" rx="8" fill="#0A0F15" stroke="#3C4856"/>
-      <rect x="18" y="42" width="50" height="64" rx="5" fill="#151E28" stroke="#92502B" stroke-dasharray="4 3"/>
-      <path d="M22 96L35 66L47 84L60 55" stroke="url(#horizontal)" stroke-width="2.4" fill="none"/>
-      <circle cx="43" cy="158" r="3.7" fill="#FFA114"/>
-      <path d="M92 52H122L139 35H195M92 88H139M92 122H122L139 139H195" fill="none" stroke="#C56B35" stroke-width="1.6"/>
-      <g fill="#201D1B" stroke="#A85D32"><rect x="139" y="20" width="65" height="28" rx="7"/><rect x="139" y="74" width="65" height="28" rx="7"/><rect x="139" y="126" width="65" height="28" rx="7"/></g>
-      <g class="m" fill="#FFD9A0" text-anchor="middle" font-size="9"><text x="171.5" y="38">GEMINI</text><text x="171.5" y="92">YOLO / CLIP</text><text x="171.5" y="144">FAISS</text></g>
-      <text class="m" x="102" y="195" font-size="9" fill="#AAB4C0" text-anchor="middle">CAPTURA → EMBEDDING → BÚSQUEDA</text>
-    </g>
-<rect class="pulse" x="28" y="225" width="6" height="6" rx="3" fill="#FA6410"/><text class="m" x="42" y="231" font-size="8.5" fill="#778391" letter-spacing=".7">ARITZ GONZÁLEZ</text>
-</svg>
+ <linearGradient id="fire" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFA114"/><stop offset=".55" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
+ <linearGradient id="fireV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFA114"/><stop offset=".6" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121822"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
+ <radialGradient id="glow"><stop offset="0" stop-color="#FA6410" stop-opacity=".22"/><stop offset="1" stop-color="#FA6410" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#28313D" stroke-width="1"/></pattern>
+ <filter id="soft"><feGaussianBlur stdDeviation="12"/></filter>
+ 
+</defs>
+<style>
+.s{font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Arial,sans-serif}.m{font-family:'SFMono-Regular',Consolas,monospace}
+@keyframes dash{to{stroke-dashoffset:-120}}@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes blink{0%,48%,100%{opacity:1}50%{opacity:.3}}@keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes glow{0%,100%{opacity:.45}50%{opacity:.9}}@keyframes orbit{to{transform:rotate(360deg)}}
+.trace{stroke-dasharray:5 9;animation:dash 9s linear infinite}.pulse{animation:pulse 3s ease-in-out infinite}.blink{animation:blink 2.2s steps(2,end) infinite}.float{animation:drift 7s ease-in-out infinite}.glowing{animation:glow 4s ease-in-out infinite}
+
+@media (prefers-reduced-motion:reduce){.trace,.pulse,.blink,.float,.glowing{animation:none!important}}
+</style><rect width="720" height="320" rx="18" fill="url(#bg)"/><rect width="720" height="320" rx="18" fill="url(#grid)" opacity=".55"/><ellipse cx="590.4" cy="76.8" rx="172.79999999999998" ry="176.0" fill="url(#glow)" filter="url(#soft)"/><rect x="1" y="1" width="718" height="318" rx="17" fill="none" stroke="#46515F" stroke-opacity=".5"/><path d="M430 24V296" stroke="#3B4654" stroke-width="1" opacity=".8"/><path d="M28 29H68" stroke="url(#fire)" stroke-width="3" stroke-linecap="round"/><text x="30" y="53" font-size="9" fill="#FFA114" font-weight="700" class="m" letter-spacing="1.8">02 / ACADEMIC · TEAM</text><text x="30" y="103" font-size="29" fill="#F2F4F7" font-weight="760" class="s" letter-spacing="-.6">IKEA App</text><text x="31" y="135" font-size="13" fill="#AAB4C0" font-weight="450" class="s">Reconocimiento visual de mobiliario: Gemini como</text><text x="31" y="155" font-size="13" fill="#AAB4C0" font-weight="450" class="s">motor principal y pipeline local de respaldo.</text><rect x="30" y="220" width="68" height="23" rx="11.5" fill="#1B222C" stroke="#FFA114" stroke-opacity=".48"/><circle cx="40" cy="231.5" r="2.2" fill="#FFA114"/><text x="48" y="235" font-size="8.2" fill="#F5C77F" font-weight="700" letter-spacing=".6" class="m">PYTHON</text><rect x="106" y="220" width="70" height="23" rx="11.5" fill="#1B222C" stroke="#FFA114" stroke-opacity=".48"/><circle cx="116" cy="231.5" r="2.2" fill="#FFA114"/><text x="124" y="235" font-size="8.2" fill="#F5C77F" font-weight="700" letter-spacing=".6" class="m">GEMINI</text><rect x="184" y="220" width="96" height="23" rx="11.5" fill="#1B222C" stroke="#FFA114" stroke-opacity=".48"/><circle cx="194" cy="231.5" r="2.2" fill="#FFA114"/><text x="202" y="235" font-size="8.2" fill="#F5C77F" font-weight="700" letter-spacing=".6" class="m">YOLO-WORLD</text><rect x="288" y="220" width="82" height="23" rx="11.5" fill="#1B222C" stroke="#FFA114" stroke-opacity=".48"/><circle cx="298" cy="231.5" r="2.2" fill="#FFA114"/><text x="306" y="235" font-size="8.2" fill="#F5C77F" font-weight="700" letter-spacing=".6" class="m">OPENCLIP</text><rect x="30" y="249" width="58" height="23" rx="11.5" fill="#1B222C" stroke="#FFA114" stroke-opacity=".48"/><circle cx="40" cy="260.5" r="2.2" fill="#FFA114"/><text x="48" y="264" font-size="8.2" fill="#F5C77F" font-weight="700" letter-spacing=".6" class="m">FAISS</text><text x="31" y="302" font-size="7.3" fill="#748190" font-weight="600" class="m" letter-spacing="1">ARITZ GONZÁLEZ  /  PERSONAL &amp; ACADEMIC WORK</text><g transform="translate(448 35) scale(.80 .90)">
+<rect x="8" y="67" width="55" height="48" rx="9" fill="#151E29" stroke="#FFA114"/><circle cx="35" cy="91" r="13" fill="none" stroke="#F2F4F7" stroke-width="2"/><circle cx="35" cy="91" r="5" fill="url(#fire)"/><path d="M22 67l7-8h13l7 8" fill="none" stroke="#FFA114" stroke-width="2"/>
+<text x="35" y="131" class="m" font-size="8" fill="#AAB4C0" text-anchor="middle">CAMERA</text>
+<path d="M64 91H92" stroke="#FFA114" stroke-width="2"/><path d="M86 86l6 5-6 5" fill="none" stroke="#FFA114" stroke-width="2"/>
+<rect x="96" y="71" width="88" height="40" rx="9" fill="#211E25" stroke="#B89BFF"/><path d="M110 91q8-15 16 0t16 0t16 0" fill="none" stroke="#B89BFF" stroke-width="2"/><text x="140" y="124" class="m" font-size="8" fill="#C9B9F5" text-anchor="middle">GEMINI · MAIN</text>
+<path d="M140 112V153H84" fill="none" stroke="#46515F" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="90" y="147" class="m" font-size="7.5" fill="#AAB4C0">LOCAL FALLBACK</text>
+<rect x="10" y="166" width="92" height="35" rx="7" fill="#151E29" stroke="#FA6410"/><rect x="21" y="175" width="21" height="17" fill="none" stroke="#FFA114" stroke-width="1.5"/><path d="M21 175h6m-6 0v6m21-6h-6m6 0v6M21 192v-6m0 6h6m15-6v6h-6" stroke="#FFA114"/><text x="64" y="187" class="m" font-size="8" text-anchor="middle" fill="#F2F4F7">YOLO</text>
+<path d="M103 183H126" stroke="#FA6410" stroke-width="1.8"/><path d="M120 178l6 5-6 5" stroke="#FA6410" fill="none" stroke-width="1.8"/>
+<rect x="130" y="166" width="92" height="35" rx="7" fill="#151E29" stroke="#FA6410"/><g fill="#FFA114"><circle cx="144" cy="177" r="2"/><circle cx="155" cy="177" r="2"/><circle cx="166" cy="177" r="2"/><circle cx="144" cy="188" r="2"/><circle cx="155" cy="188" r="2"/><circle cx="166" cy="188" r="2"/></g><text x="195" y="187" class="m" font-size="8" text-anchor="middle" fill="#F2F4F7">CLIP</text>
+<path d="M223 183H243" stroke="#FA6410" stroke-width="1.8"/><path d="M237 178l6 5-6 5" stroke="#FA6410" fill="none" stroke-width="1.8"/>
+<rect x="247" y="166" width="52" height="35" rx="7" fill="#151E29" stroke="#FFA114"/><g fill="none" stroke="#FFA114"><circle cx="260" cy="178" r="3"/><circle cx="275" cy="190" r="3"/><circle cx="287" cy="177" r="3"/><path d="M263 180l9 8 12-9"/></g><text x="273" y="215" class="m" font-size="7.5" fill="#AAB4C0" text-anchor="middle">FAISS</text>
+<text x="151" y="250" class="m" font-size="8" fill="#FFA114" text-anchor="middle" letter-spacing="1">REMOTE MODEL / LOCAL PIPELINE</text>
+<path d="M185 91H310V145" stroke="#B89BFF" stroke-width="1.5" opacity=".75" fill="none"/><path d="M299 183H310V149" stroke="#FFA114" stroke-width="1.4" stroke-dasharray="3 3" fill="none"/><circle cx="310" cy="147" r="4" fill="#B89BFF" class="pulse"/><text x="310" y="165" class="m" font-size="7" fill="#AAB4C0" text-anchor="middle">PRODUCT</text>
+</g></svg>

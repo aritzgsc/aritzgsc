@@ -1,38 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="Entender el sistema. Construir con criterio. Aritz González.">
-<title>Entender el sistema. Construir con criterio. · Aritz González</title>
-<style>
-.s{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}
-.m{font-family:'JetBrains Mono',ui-monospace,Consolas,monospace}
-@keyframes flow{0%{stroke-dashoffset:0;opacity:.65}50%{opacity:1}100%{stroke-dashoffset:-420;opacity:.65}}
-@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
-.flow{stroke-dasharray:8 12;animation:flow 12s linear infinite}
-.node{animation:pulse 3s ease-in-out infinite}
-@media(prefers-reduced-motion:reduce){.flow,.node{animation:none}}
-</style>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="104" viewBox="0 0 1120 104" role="img" aria-labelledby="title desc">
+<title id="title">Entender el sistema. Construir con criterio. Aritz González.</title><desc id="desc">Entender el sistema. Construir con criterio. Aritz González.</desc>
 <defs>
- <linearGradient id="fire" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFA114"/><stop offset=".52" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
- <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121822"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
- <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#222B36" stroke-width="1"/></pattern>
- <radialGradient id="heat"><stop offset="0" stop-color="#FA6410" stop-opacity=".16"/><stop offset="1" stop-color="#FA6410" stop-opacity="0"/></radialGradient>
+ <linearGradient id="fire" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFA114"/><stop offset=".55" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
+ <linearGradient id="fireV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFA114"/><stop offset=".6" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121822"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
+ <radialGradient id="glow"><stop offset="0" stop-color="#FA6410" stop-opacity=".22"/><stop offset="1" stop-color="#FA6410" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#28313D" stroke-width="1"/></pattern>
+ <filter id="soft"><feGaussianBlur stdDeviation="12"/></filter>
+ 
 </defs>
-<rect x="1" y="1" width="1198" height="168" rx="18" fill="url(#bg)" stroke="#303946"/>
-<rect x="2" y="2" width="1196" height="166" rx="17" fill="url(#grid)" opacity=".46"/>
-<ellipse cx="180" cy="86" rx="280" ry="110" fill="url(#heat)"/>
-<path d="M30 26H1170" stroke="url(#fire)" stroke-width="2.4"/>
-<path d="M30 144H1170" stroke="#303946" stroke-width="1"/>
-<g transform="translate(68 57)">
- <rect x="0" y="0" width="44" height="44" rx="11" fill="#161E29" stroke="#FA6410" stroke-opacity=".68"/>
- <path d="M9 15H20L27 22H35M9 29H18L22 25H35" stroke="url(#fire)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
- <circle cx="9" cy="15" r="2.7" fill="#FFA114"/><circle cx="9" cy="29" r="2.7" fill="#DE1421"/><circle cx="35" cy="22" r="3" fill="#FA6410"/>
-</g>
-<text class="s" x="132" y="87" font-size="28" font-weight="820" fill="#F2F4F7" letter-spacing="-.6">ENTENDER EL SISTEMA. CONSTRUIR CON CRITERIO.</text>
-<text class="m" x="134" y="119" font-size="11" fill="#AAB4C0" letter-spacing="1.8">SOFTWARE ENGINEERING  /  APPLIED AI  /  AGENTIC SYSTEMS</text>
-<text class="m" x="1132" y="92" text-anchor="end" font-size="11" fill="#FFA114">ARITZ GONZÁLEZ</text>
-<g fill="none" stroke="url(#fire)" stroke-width="1.7" opacity=".85">
- <path d="M880 75H934L960 49H1002M934 75L960 101H1002"/>
- <path class="flow" d="M880 75H934L960 49H1002M934 75L960 101H1002"/>
-</g>
-<circle class="node" cx="880" cy="75" r="4" fill="#FFA114"/><circle class="node" cx="1002" cy="49" r="4" fill="#FA6410"/><circle class="node" cx="1002" cy="101" r="4" fill="#DE1421"/>
-<text class="m" x="68" y="158" font-size="9.5" fill="#778391" letter-spacing="1.2">ARQUITECTURA  ·  INTEGRACIÓN  ·  VERIFICACIÓN</text>
-<text class="m" x="1132" y="158" text-anchor="end" font-size="9.5" fill="#778391" letter-spacing="1.2">[ END OF PROFILE ]</text>
-</svg>
+<style>
+.s{font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Arial,sans-serif}.m{font-family:'SFMono-Regular',Consolas,monospace}
+@keyframes dash{to{stroke-dashoffset:-120}}@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes blink{0%,48%,100%{opacity:1}50%{opacity:.3}}@keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes glow{0%,100%{opacity:.45}50%{opacity:.9}}@keyframes orbit{to{transform:rotate(360deg)}}
+.trace{stroke-dasharray:5 9;animation:dash 9s linear infinite}.pulse{animation:pulse 3s ease-in-out infinite}.blink{animation:blink 2.2s steps(2,end) infinite}.float{animation:drift 7s ease-in-out infinite}.glowing{animation:glow 4s ease-in-out infinite}
+
+@media (prefers-reduced-motion:reduce){.trace,.pulse,.blink,.float,.glowing{animation:none!important}}
+</style><rect x="1" y="1" width="1118" height="102" rx="12" fill="url(#bg)" stroke="#354151"/><path d="M24 52H180L208 24H260M208 80H260M260 24H322M260 80H322" fill="none" stroke="url(#fire)" stroke-width="2" class="trace"/><circle cx="24" cy="52" r="5" fill="#FFA114" class="pulse"/><circle cx="322" cy="24" r="4" fill="#FA6410"/><circle cx="322" cy="80" r="4" fill="#DE1421"/><text x="360" y="45" class="s" fill="#F2F4F7" font-size="21" font-weight="760">ENTENDER EL SISTEMA.</text><text x="360" y="72" class="s" fill="#F2F4F7" font-size="21" font-weight="760">CONSTRUIR CON <tspan fill="url(#fire)">CRITERIO.</tspan></text><text x="1090" y="91" text-anchor="end" class="m" fill="#748190" font-size="7.5" letter-spacing="1.2">ARITZ GONZÁLEZ  /  ENGINEERING · AI · SYSTEMS</text></svg>

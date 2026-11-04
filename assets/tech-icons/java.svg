@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="title desc">
+<title id="title">Java — pictograma conceptual</title>
+<desc id="desc">Taza de café con vapor, pictograma conceptual para identificar Java.</desc>
+<g fill="none" stroke="#ED8B00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M16 7c-5 5 5 5 0 10M25 5c-5 6 5 6 0 12M34 8c-5 5 5 6 0 11"/>
+  <path d="M9 21h27l-2.5 16H12L9 21Z" fill="#ED8B00" fill-opacity=".12"/>
+  <path d="M36 24h3.5a5.5 5.5 0 0 1 0 11H35"/>
+  <path d="M14 42h22"/>
+</g>
+</svg>

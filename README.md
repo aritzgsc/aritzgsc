@@ -108,20 +108,61 @@ Prototipo web multipágina para un restaurante ficticio: portada, carta, experie
 
 <img src="./assets/divider-animated.svg" width="100%" alt="" />
 
-### 03 / Áreas de interés
+### 03 / Áreas y stack técnico
 
-<img src="./assets/focus-dark.svg" width="100%" alt="Cuatro áreas: ingeniería de software, IA aplicada y visión, sistemas con agentes, y sistemas y datos." />
+<img src="./assets/focus-dark.svg" width="100%" alt="Áreas de interés: ingeniería de software, IA y visión artificial, sistemas con agentes, sistemas y datos." />
 
-**Tecnologías utilizadas en proyectos**
+**Herramientas utilizadas en proyectos reales de aprendizaje, prototipos y desarrollo personal.**
 
-| Área | Herramientas y tecnologías |
-| :-- | :-- |
-| **Lenguajes** | Python · C · C++ · Java · JavaScript · SQL · PowerShell · HTML · CSS |
-| **Aplicaciones y sistemas** | Django · FastAPI · REST · SQLite · MariaDB · Docker · arquitectura cliente-servidor |
-| **IA aplicada y visión** | Gemini · PyTorch · YOLO-World · OpenCLIP · embeddings · FAISS |
-| **Herramientas para agentes** | OpenCode · MCP · Playwright · agentes · automatización |
+<p><sub><b>LANGUAGES & RUNTIMES</b></sub></p>
+<table width="100%">
+  <tr>
+    <td align="center" width="25%"><img src="./assets/tech-icons/python.svg" width="30" height="30" alt="Python"/><br/><b>Python</b><br/><sub>backend · IA</sub></td>
+    <td align="center" width="25%"><img src="./assets/tech-icons/c.svg" width="30" height="30" alt="C"/><br/><b>C</b><br/><sub>programación de sistemas</sub></td>
+    <td align="center" width="25%"><img src="./assets/tech-icons/cplusplus.svg" width="30" height="30" alt="C++"/><br/><b>C++</b><br/><sub>cliente / servidor</sub></td>
+    <td align="center" width="25%"><img src="./assets/tech-icons/java.svg" width="30" height="30" alt="Java — pictograma conceptual"/><br/><b>Java</b><br/><sub>aplicaciones de escritorio</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><img src="./assets/tech-icons/javascript.svg" width="30" height="30" alt="JavaScript"/><br/><b>JavaScript</b><br/><sub>plugins · tooling</sub></td>
+    <td align="center" width="25%"><img src="./assets/tech-icons/html5.svg" width="30" height="30" alt="HTML5"/><br/><b>HTML5</b><br/><sub>estructura web</sub></td>
+    <td align="center" width="25%"><img src="./assets/tech-icons/css.svg" width="30" height="30" alt="CSS3"/><br/><b>CSS3</b><br/><sub>interfaces responsive</sub></td>
+    <td align="center" width="25%"><img src="./assets/tech-icons/powershell.svg" width="30" height="30" alt="PowerShell"/><br/><b>PowerShell</b><br/><sub>automatización local</sub></td>
+  </tr>
+</table>
 
-<sub>La tabla recoge tecnologías utilizadas en distintos proyectos; no implica el mismo nivel de profundidad en todas ni constituye una lista de certificaciones.</sub>
+<p><sub><b>APPLICATIONS & DATA</b></sub></p>
+<table width="100%">
+  <tr>
+    <td align="center" width="25%"><img src="./assets/tech-icons/django.svg" width="30" height="30" alt="Django"/><br/><b>Django</b><br/><sub>web · autenticación</sub></td>
+    <td align="center" width="25%"><img src="./assets/tech-icons/fastapi.svg" width="30" height="30" alt="FastAPI"/><br/><b>FastAPI</b><br/><sub>servicios Python</sub></td>
+    <td align="center" width="25%"><img src="./assets/tech-icons/sqlite.svg" width="30" height="30" alt="SQLite"/><br/><b>SQLite</b><br/><sub>persistencia embebida</sub></td>
+    <td align="center" width="25%"><img src="./assets/tech-icons/mariadb.svg" width="30" height="30" alt="MariaDB"/><br/><b>MariaDB</b><br/><sub>base relacional</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><img src="./assets/tech-icons/docker.svg" width="30" height="30" alt="Docker"/><br/><b>Docker</b><br/><sub>entornos reproducibles</sub></td>
+    <td align="center" width="25%"><img src="./assets/tech-icons/git.svg" width="30" height="30" alt="Git"/><br/><b>Git</b><br/><sub>control de versiones</sub></td>
+    <td width="25%"></td>
+    <td width="25%"></td>
+  </tr>
+</table>
+
+<p><sub><b>APPLIED AI & AGENTIC TOOLING</b></sub></p>
+<table width="100%">
+  <tr>
+    <td align="center" width="25%"><img src="./assets/tech-icons/gemini.svg" width="30" height="30" alt="Gemini"/><br/><b>Gemini</b><br/><sub>visión multimodal</sub></td>
+    <td align="center" width="25%"><img src="./assets/tech-icons/pytorch.svg" width="30" height="30" alt="PyTorch"/><br/><b>PyTorch</b><br/><sub>modelos de visión</sub></td>
+    <td align="center" width="25%"><img src="./assets/tech-icons/yolo-world.svg" width="30" height="30" alt="YOLO-World"/><br/><b>YOLO-World</b><br/><sub>detección open-vocabulary</sub></td>
+    <td align="center" width="25%"><img src="./assets/tech-icons/openclip.svg" width="30" height="30" alt="OpenCLIP"/><br/><b>OpenCLIP</b><br/><sub>embeddings visuales</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><img src="./assets/tech-icons/faiss.svg" width="30" height="30" alt="FAISS"/><br/><b>FAISS</b><br/><sub>búsqueda vectorial</sub></td>
+    <td align="center" width="25%"><img src="./assets/tech-icons/opencode.svg" width="30" height="30" alt="OpenCode"/><br/><b>OpenCode</b><br/><sub>entorno de agentes</sub></td>
+    <td align="center" width="25%"><img src="./assets/tech-icons/mcp.svg" width="30" height="30" alt="MCP"/><br/><b>MCP</b><br/><sub>conexión de herramientas</sub></td>
+    <td align="center" width="25%"><img src="./assets/tech-icons/playwright.svg" width="30" height="30" alt="Playwright"/><br/><b>Playwright</b><br/><sub>automatización de navegador</sub></td>
+  </tr>
+</table>
+
+<sub>La presencia de una tecnología indica que aparece en alguno de los proyectos; no representa certificaciones ni un nivel homogéneo de dominio. Los pictogramas sin marca oficial son ilustraciones conceptuales propias. Los logotipos de marca se incluyen para identificar las tecnologías y conservan sus formas y colores reconocibles.</sub>
 
 <img src="./assets/divider-animated.svg" width="100%" alt="" />
 

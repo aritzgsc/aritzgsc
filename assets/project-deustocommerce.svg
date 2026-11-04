@@ -1,33 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="252" viewBox="0 0 640 252" role="img" aria-labelledby="t d">
-<title id="t">DeustoCommerce</title><desc id="d">ACADÉMICO · EQUIPO. Sistema modular de comercio con administración C y cliente/servidor C++.</desc>
-<style>.s{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}.m{font-family:'JetBrains Mono',ui-monospace,Consolas,monospace}@keyframes beat{0%,100%{opacity:.45}50%{opacity:1}}.pulse{animation:beat 3.8s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.pulse{animation:none}}</style>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320" role="img" aria-labelledby="title desc">
+<title id="title">DeustoCommerce: módulo administrativo en C, cliente y servidor C++ con conexiones concurrentes, TLS y persistencia SQLite.</title><desc id="desc">DeustoCommerce: módulo administrativo en C, cliente y servidor C++ con conexiones concurrentes, TLS y persistencia SQLite.</desc>
 <defs>
-      <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFA114"/><stop offset=".52" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
-      <linearGradient id="horizontal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFA114"/><stop offset=".52" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
-      <linearGradient id="reverse" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#DE1421"/><stop offset=".5" stop-color="#FA6410"/><stop offset="1" stop-color="#FFA114"/></linearGradient>
-      <linearGradient id="background" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121822"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
-      <radialGradient id="heat"><stop offset="0" stop-color="#FA6410" stop-opacity=".30"/><stop offset="1" stop-color="#FA6410" stop-opacity="0"/></radialGradient>
-      <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#222B36" stroke-width="1"/></pattern>
-      <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-      <clipPath id="clip"><rect x="1" y="1" width="638" height="250" rx="22"/></clipPath>
-      
-    </defs>
-<g clip-path="url(#clip)"><rect width="640" height="252" fill="url(#background)"/><rect width="640" height="252" fill="url(#grid)" opacity=".58"/><ellipse cx="570" cy="70" rx="170" ry="150" fill="url(#heat)" opacity=".45"/></g>
-<rect x="1" y="1" width="638" height="250" rx="22" fill="none" stroke="#5A3828" stroke-width="1.6"/>
-<path d="M22 28H54" stroke="url(#horizontal)" stroke-width="3" stroke-linecap="round"/>
-<text class="m" x="28" y="54" font-size="10.5" font-weight="700" fill="#FFA114" letter-spacing="1.4">03 / ACADÉMICO · EQUIPO</text>
-<text class="s" x="28" y="98" font-size="27" font-weight="850" fill="#F2F4F7" letter-spacing="-.5">DeustoCommerce</text>
-<text class="s" x="28" y="135" font-size="14" fill="#AAB4C0">Sistema modular de comercio con</text><text class="s" x="28" y="156" font-size="14" fill="#AAB4C0">administración C y cliente/servidor C++.</text>
-<rect x="28" y="198" width="58" height="25" rx="12.5" fill="#271F1B" stroke="#6A3D29" stroke-width="1"/><text class="m" x="57.0" y="214.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#FFD9A0" letter-spacing=".2">C</text><rect x="94" y="198" width="58" height="25" rx="12.5" fill="#271F1B" stroke="#6A3D29" stroke-width="1"/><text class="m" x="123.0" y="214.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#FFD9A0" letter-spacing=".2">C++</text><rect x="160" y="198" width="65" height="25" rx="12.5" fill="#271F1B" stroke="#6A3D29" stroke-width="1"/><text class="m" x="192.3" y="214.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#FFD9A0" letter-spacing=".2">SQLITE</text><rect x="232.6" y="198" width="72" height="25" rx="12.5" fill="#271F1B" stroke="#6A3D29" stroke-width="1"/><text class="m" x="268.4" y="214.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#FFD9A0" letter-spacing=".2">OPENSSL</text>
-<path d="M381 26V226" stroke="#3D4652" stroke-width="1.2"/>
-<g transform="translate(375 43)">
-      <g fill="#171E28" stroke="#B96436" stroke-width="1.4"><rect x="0" y="10" width="76" height="42" rx="8"/><rect x="94" y="10" width="76" height="42" rx="8"/><rect x="188" y="10" width="76" height="42" rx="8"/><rect x="75" y="118" width="112" height="44" rx="8"/></g>
-      <g class="m" fill="#FFD9A0" text-anchor="middle" font-size="10"><text x="38" y="35">ADMIN</text><text x="132" y="35">SERVIDOR</text><text x="226" y="35">CLIENTE</text><text x="131" y="144">SQLITE</text></g>
-      <g fill="none" stroke="url(#horizontal)" stroke-width="1.7"><path d="M76 31H94M170 31H188M132 52V83H131V118M38 52V83H131M226 52V83H131"/></g>
-      <circle cx="132" cy="83" r="4" fill="#FFA114"/>
-      <path d="M5 184H250" stroke="#46515D"/>
-      <g class="m" fill="#AAB4C0" font-size="9"><text x="5" y="199">C</text><text x="117" y="199">C++</text><text x="220" y="199">TLS</text></g>
-      <g fill="#FFA114"><circle cx="5" cy="184" r="3"/><circle cx="132" cy="184" r="3"/><circle cx="250" cy="184" r="3"/></g>
-    </g>
-<rect class="pulse" x="28" y="225" width="6" height="6" rx="3" fill="#FA6410"/><text class="m" x="42" y="231" font-size="8.5" fill="#778391" letter-spacing=".7">ARITZ GONZÁLEZ</text>
-</svg>
+ <linearGradient id="fire" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFA114"/><stop offset=".55" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
+ <linearGradient id="fireV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFA114"/><stop offset=".6" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121822"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
+ <radialGradient id="glow"><stop offset="0" stop-color="#FA6410" stop-opacity=".22"/><stop offset="1" stop-color="#FA6410" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#28313D" stroke-width="1"/></pattern>
+ <filter id="soft"><feGaussianBlur stdDeviation="12"/></filter>
+ 
+</defs>
+<style>
+.s{font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Arial,sans-serif}.m{font-family:'SFMono-Regular',Consolas,monospace}
+@keyframes dash{to{stroke-dashoffset:-120}}@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes blink{0%,48%,100%{opacity:1}50%{opacity:.3}}@keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes glow{0%,100%{opacity:.45}50%{opacity:.9}}@keyframes orbit{to{transform:rotate(360deg)}}
+.trace{stroke-dasharray:5 9;animation:dash 9s linear infinite}.pulse{animation:pulse 3s ease-in-out infinite}.blink{animation:blink 2.2s steps(2,end) infinite}.float{animation:drift 7s ease-in-out infinite}.glowing{animation:glow 4s ease-in-out infinite}
+
+@media (prefers-reduced-motion:reduce){.trace,.pulse,.blink,.float,.glowing{animation:none!important}}
+</style><rect width="720" height="320" rx="18" fill="url(#bg)"/><rect width="720" height="320" rx="18" fill="url(#grid)" opacity=".55"/><ellipse cx="590.4" cy="76.8" rx="172.79999999999998" ry="176.0" fill="url(#glow)" filter="url(#soft)"/><rect x="1" y="1" width="718" height="318" rx="17" fill="none" stroke="#46515F" stroke-opacity=".5"/><path d="M430 24V296" stroke="#3B4654" stroke-width="1" opacity=".8"/><path d="M28 29H68" stroke="url(#fire)" stroke-width="3" stroke-linecap="round"/><text x="30" y="53" font-size="9" fill="#FFA114" font-weight="700" class="m" letter-spacing="1.8">03 / ACADEMIC · TEAM</text><text x="30" y="103" font-size="29" fill="#F2F4F7" font-weight="760" class="s" letter-spacing="-.6">DeustoCommerce</text><text x="31" y="135" font-size="13" fill="#AAB4C0" font-weight="450" class="s">Sistema modular de comercio: administración en C,</text><text x="31" y="155" font-size="13" fill="#AAB4C0" font-weight="450" class="s">cliente/servidor C++ y persistencia SQLite.</text><rect x="30" y="220" width="40" height="23" rx="11.5" fill="#1B222C" stroke="#FFA114" stroke-opacity=".48"/><circle cx="40" cy="231.5" r="2.2" fill="#FFA114"/><text x="48" y="235" font-size="8.2" fill="#F5C77F" font-weight="700" letter-spacing=".6" class="m">C</text><rect x="78" y="220" width="52" height="23" rx="11.5" fill="#1B222C" stroke="#FFA114" stroke-opacity=".48"/><circle cx="88" cy="231.5" r="2.2" fill="#FFA114"/><text x="96" y="235" font-size="8.2" fill="#F5C77F" font-weight="700" letter-spacing=".6" class="m">C++</text><rect x="138" y="220" width="66" height="23" rx="11.5" fill="#1B222C" stroke="#FFA114" stroke-opacity=".48"/><circle cx="148" cy="231.5" r="2.2" fill="#FFA114"/><text x="156" y="235" font-size="8.2" fill="#F5C77F" font-weight="700" letter-spacing=".6" class="m">SQLITE</text><rect x="212" y="220" width="78" height="23" rx="11.5" fill="#1B222C" stroke="#FFA114" stroke-opacity=".48"/><circle cx="222" cy="231.5" r="2.2" fill="#FFA114"/><text x="230" y="235" font-size="8.2" fill="#F5C77F" font-weight="700" letter-spacing=".6" class="m">OPENSSL</text><rect x="298" y="220" width="88" height="23" rx="11.5" fill="#1B222C" stroke="#FFA114" stroke-opacity=".48"/><circle cx="308" cy="231.5" r="2.2" fill="#FFA114"/><text x="316" y="235" font-size="8.2" fill="#F5C77F" font-weight="700" letter-spacing=".6" class="m">LIBSODIUM</text><text x="31" y="302" font-size="7.3" fill="#748190" font-weight="600" class="m" letter-spacing="1">ARITZ GONZÁLEZ  /  PERSONAL &amp; ACADEMIC WORK</text><g transform="translate(448 64) scale(.70 .90)">
+<rect x="5" y="25" width="78" height="48" rx="8" fill="#151E29" stroke="#FFA114"/><text x="44" y="45" text-anchor="middle" class="m" font-size="8" fill="#FFA114">ADMIN</text><text x="44" y="59" text-anchor="middle" class="m" font-size="10" fill="#F2F4F7">C</text>
+<rect x="5" y="160" width="78" height="48" rx="8" fill="#151E29" stroke="#FFA114"/><text x="44" y="180" text-anchor="middle" class="m" font-size="8" fill="#FFA114">CLIENT</text><text x="44" y="194" text-anchor="middle" class="m" font-size="10" fill="#F2F4F7">C++</text>
+<rect x="145" y="94" width="88" height="58" rx="9" fill="#1E2631" stroke="url(#fire)" stroke-width="1.8"/><circle cx="189" cy="110" r="4" fill="#FFA114" class="pulse"/><text x="189" y="130" text-anchor="middle" class="m" font-size="9" fill="#F2F4F7">SERVER</text><text x="189" y="143" text-anchor="middle" class="m" font-size="7" fill="#AAB4C0">C++ / THREADS</text>
+<rect x="300" y="94" width="80" height="58" rx="9" fill="#151E29" stroke="#FA6410"/><path d="M319 112h42M319 121h42M319 130h42" stroke="#FA6410" stroke-width="2" opacity=".8"/><text x="340" y="145" text-anchor="middle" class="m" font-size="7" fill="#F2F4F7">SQLITE</text>
+<path d="M83 49H116V122H145" fill="none" stroke="#FFA114" stroke-width="1.7"/><path d="M83 184H116V122H145" fill="none" stroke="#FFA114" stroke-width="1.7"/><path d="M233 123H300" fill="none" stroke="#FA6410" stroke-width="2"/><path d="M292 118l8 5-8 5" stroke="#FA6410" fill="none" stroke-width="1.7"/>
+<text x="267" y="111" class="m" font-size="7" fill="#FFA114" text-anchor="middle">PERSISTENCE</text>
+<path d="M88 184V226H262V152" fill="none" stroke="#46515F" stroke-dasharray="4 5"/><text x="174" y="242" class="m" font-size="8" fill="#AAB4C0" text-anchor="middle">TLS · SESSION · CONCURRENCY</text>
+</g></svg>

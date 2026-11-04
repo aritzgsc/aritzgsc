@@ -36,3 +36,10 @@ Una identidad personal coordinada con la de [Quemando Tokens](https://github.com
 - Proyectos personales y académicos diferenciados; trabajos de equipo etiquetados como tales.
 - Responsabilidad principal de desarrollo expresada sin alterar historiales Git ni borrar el contexto colectivo.
 - El portfolio se considera publicado solo cuando GitHub Pages responda y se haya comprobado.
+
+## Ilustración técnica y tecnologías
+
+- Las seis fichas SVG describen el flujo de cada proyecto: entrada, procesamiento, componentes y persistencia cuando está documentado. No simulan capturas reales ni inventan pantallas funcionales.
+- Las tecnologías se presentan como una librería de marcas con contexto breve de uso. Las marcas publicadas por Simple Icons conservan su forma y color; los conceptos sin marca oficial usan pictogramas originales identificados por el nombre.
+- Las mismas piezas de identidad (retícula, circuito, nodos, superficies carbón y degradado brasa) se reutilizan en GitHub y portfolio.
+- La presencia de un logo significa que la tecnología aparece en los proyectos; no indica certificación ni nivel de dominio.

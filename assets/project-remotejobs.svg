@@ -1,34 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="252" viewBox="0 0 640 252" role="img" aria-labelledby="t d">
-<title id="t">Remote Jobs</title><desc id="d">ACADÉMICO · EQUIPO. Plataforma Django para explorar empleo junior y prácticas.</desc>
-<style>.s{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}.m{font-family:'JetBrains Mono',ui-monospace,Consolas,monospace}@keyframes beat{0%,100%{opacity:.45}50%{opacity:1}}.pulse{animation:beat 3.8s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.pulse{animation:none}}</style>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320" role="img" aria-labelledby="title desc">
+<title id="title">Remote Jobs: búsqueda y filtros que pasan por vistas Django y modelos relacionales para renderizar listados, perfiles y favoritos.</title><desc id="desc">Remote Jobs: búsqueda y filtros que pasan por vistas Django y modelos relacionales para renderizar listados, perfiles y favoritos.</desc>
 <defs>
-      <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFA114"/><stop offset=".52" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
-      <linearGradient id="horizontal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFA114"/><stop offset=".52" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
-      <linearGradient id="reverse" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#DE1421"/><stop offset=".5" stop-color="#FA6410"/><stop offset="1" stop-color="#FFA114"/></linearGradient>
-      <linearGradient id="background" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121822"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
-      <radialGradient id="heat"><stop offset="0" stop-color="#FA6410" stop-opacity=".30"/><stop offset="1" stop-color="#FA6410" stop-opacity="0"/></radialGradient>
-      <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#222B36" stroke-width="1"/></pattern>
-      <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-      <clipPath id="clip"><rect x="1" y="1" width="638" height="250" rx="22"/></clipPath>
-      
-    </defs>
-<g clip-path="url(#clip)"><rect width="640" height="252" fill="url(#background)"/><rect width="640" height="252" fill="url(#grid)" opacity=".58"/><ellipse cx="570" cy="70" rx="170" ry="150" fill="url(#heat)" opacity=".45"/></g>
-<rect x="1" y="1" width="638" height="250" rx="22" fill="none" stroke="#5A3828" stroke-width="1.6"/>
-<path d="M22 28H54" stroke="url(#horizontal)" stroke-width="3" stroke-linecap="round"/>
-<text class="m" x="28" y="54" font-size="10.5" font-weight="700" fill="#FFA114" letter-spacing="1.4">04 / ACADÉMICO · EQUIPO</text>
-<text class="s" x="28" y="98" font-size="27" font-weight="850" fill="#F2F4F7" letter-spacing="-.5">Remote Jobs</text>
-<text class="s" x="28" y="135" font-size="14" fill="#AAB4C0">Plataforma Django para explorar</text><text class="s" x="28" y="156" font-size="14" fill="#AAB4C0">empleo junior y prácticas.</text>
-<rect x="28" y="198" width="65" height="25" rx="12.5" fill="#271F1B" stroke="#6A3D29" stroke-width="1"/><text class="m" x="60.3" y="214.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#FFD9A0" letter-spacing=".2">PYTHON</text><rect x="100.6" y="198" width="65" height="25" rx="12.5" fill="#271F1B" stroke="#6A3D29" stroke-width="1"/><text class="m" x="132.9" y="214.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#FFD9A0" letter-spacing=".2">DJANGO</text><rect x="173.2" y="198" width="65" height="25" rx="12.5" fill="#271F1B" stroke="#6A3D29" stroke-width="1"/><text class="m" x="205.5" y="214.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#FFD9A0" letter-spacing=".2">SQLITE</text><rect x="245.79999999999998" y="198" width="93" height="25" rx="12.5" fill="#271F1B" stroke="#6A3D29" stroke-width="1"/><text class="m" x="292.3" y="214.5" text-anchor="middle" font-size="9.5" font-weight="600" fill="#FFD9A0" letter-spacing=".2">HTML / CSS</text>
-<path d="M381 26V226" stroke="#3D4652" stroke-width="1.2"/>
-<g transform="translate(390 37)">
-      <rect x="0" y="0" width="250" height="180" rx="13" fill="#141B24" stroke="#9B5B34" stroke-width="1.5"/>
-      <rect x="0" y="0" width="250" height="25" rx="13" fill="#202833"/><circle cx="14" cy="12.5" r="3" fill="#FFA114"/><circle cx="25" cy="12.5" r="3" fill="#FA6410"/><circle cx="36" cy="12.5" r="3" fill="#DE1421"/>
-      <rect x="13" y="39" width="58" height="126" rx="7" fill="#1C2631" stroke="#3D4A58"/>
-      <g class="m" fill="#AAB4C0" font-size="8"><text x="23" y="55">FILTROS</text><text x="23" y="78">ROL</text><text x="23" y="100">SECTOR</text><text x="23" y="122">SKILL</text><text x="23" y="144">SALARIO</text></g>
-      <g fill="none" stroke="#FA6410" stroke-width="1.5"><rect x="22" y="62" width="5" height="5"/><rect x="22" y="84" width="5" height="5"/><rect x="22" y="106" width="5" height="5"/><rect x="22" y="128" width="5" height="5"/></g>
-      <g fill="#202A35" stroke="#46515D"><rect x="83" y="39" width="153" height="35" rx="6"/><rect x="83" y="81" width="153" height="35" rx="6"/><rect x="83" y="123" width="153" height="35" rx="6"/></g>
-      <g class="s" fill="#F2F4F7" font-size="10"><text x="94" y="54">Junior Python developer</text><text x="94" y="96">Web engineering intern</text><text x="94" y="138">Backend trainee</text></g>
-      <g class="m" fill="#FFA114" font-size="7.5"><text x="94" y="66">REMOTE · FULL TIME</text><text x="94" y="108">HYBRID · INTERNSHIP</text><text x="94" y="150">REMOTE · INTERNSHIP</text></g>
-    </g>
-<rect class="pulse" x="28" y="225" width="6" height="6" rx="3" fill="#FA6410"/><text class="m" x="42" y="231" font-size="8.5" fill="#778391" letter-spacing=".7">ARITZ GONZÁLEZ</text>
-</svg>
+ <linearGradient id="fire" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFA114"/><stop offset=".55" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
+ <linearGradient id="fireV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFA114"/><stop offset=".6" stop-color="#FA6410"/><stop offset="1" stop-color="#DE1421"/></linearGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121822"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
+ <radialGradient id="glow"><stop offset="0" stop-color="#FA6410" stop-opacity=".22"/><stop offset="1" stop-color="#FA6410" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#28313D" stroke-width="1"/></pattern>
+ <filter id="soft"><feGaussianBlur stdDeviation="12"/></filter>
+ 
+</defs>
+<style>
+.s{font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Arial,sans-serif}.m{font-family:'SFMono-Regular',Consolas,monospace}
+@keyframes dash{to{stroke-dashoffset:-120}}@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes blink{0%,48%,100%{opacity:1}50%{opacity:.3}}@keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes glow{0%,100%{opacity:.45}50%{opacity:.9}}@keyframes orbit{to{transform:rotate(360deg)}}
+.trace{stroke-dasharray:5 9;animation:dash 9s linear infinite}.pulse{animation:pulse 3s ease-in-out infinite}.blink{animation:blink 2.2s steps(2,end) infinite}.float{animation:drift 7s ease-in-out infinite}.glowing{animation:glow 4s ease-in-out infinite}
+
+@media (prefers-reduced-motion:reduce){.trace,.pulse,.blink,.float,.glowing{animation:none!important}}
+</style><rect width="720" height="320" rx="18" fill="url(#bg)"/><rect width="720" height="320" rx="18" fill="url(#grid)" opacity=".55"/><ellipse cx="590.4" cy="76.8" rx="172.79999999999998" ry="176.0" fill="url(#glow)" filter="url(#soft)"/><rect x="1" y="1" width="718" height="318" rx="17" fill="none" stroke="#46515F" stroke-opacity=".5"/><path d="M430 24V296" stroke="#3B4654" stroke-width="1" opacity=".8"/><path d="M28 29H68" stroke="url(#fire)" stroke-width="3" stroke-linecap="round"/><text x="30" y="53" font-size="9" fill="#FFA114" font-weight="700" class="m" letter-spacing="1.8">04 / ACADEMIC · TEAM</text><text x="30" y="103" font-size="29" fill="#F2F4F7" font-weight="760" class="s" letter-spacing="-.6">Remote Jobs</text><text x="31" y="135" font-size="13" fill="#AAB4C0" font-weight="450" class="s">Aplicación Django para ofertas junior con filtros,</text><text x="31" y="155" font-size="13" fill="#AAB4C0" font-weight="450" class="s">cuentas de usuario y ofertas guardadas.</text><rect x="30" y="220" width="68" height="23" rx="11.5" fill="#1B222C" stroke="#FFA114" stroke-opacity=".48"/><circle cx="40" cy="231.5" r="2.2" fill="#FFA114"/><text x="48" y="235" font-size="8.2" fill="#F5C77F" font-weight="700" letter-spacing=".6" class="m">PYTHON</text><rect x="106" y="220" width="72" height="23" rx="11.5" fill="#1B222C" stroke="#FFA114" stroke-opacity=".48"/><circle cx="116" cy="231.5" r="2.2" fill="#FFA114"/><text x="124" y="235" font-size="8.2" fill="#F5C77F" font-weight="700" letter-spacing=".6" class="m">DJANGO</text><rect x="186" y="220" width="66" height="23" rx="11.5" fill="#1B222C" stroke="#FFA114" stroke-opacity=".48"/><circle cx="196" cy="231.5" r="2.2" fill="#FFA114"/><text x="204" y="235" font-size="8.2" fill="#F5C77F" font-weight="700" letter-spacing=".6" class="m">SQLITE</text><rect x="260" y="220" width="70" height="23" rx="11.5" fill="#1B222C" stroke="#FFA114" stroke-opacity=".48"/><circle cx="270" cy="231.5" r="2.2" fill="#FFA114"/><text x="278" y="235" font-size="8.2" fill="#F5C77F" font-weight="700" letter-spacing=".6" class="m">ALLAUTH</text><rect x="30" y="249" width="84" height="23" rx="11.5" fill="#1B222C" stroke="#FFA114" stroke-opacity=".48"/><circle cx="40" cy="260.5" r="2.2" fill="#FFA114"/><text x="48" y="264" font-size="8.2" fill="#F5C77F" font-weight="700" letter-spacing=".6" class="m">HTML / CSS</text><text x="31" y="302" font-size="7.3" fill="#748190" font-weight="600" class="m" letter-spacing="1">ARITZ GONZÁLEZ  /  PERSONAL &amp; ACADEMIC WORK</text><g transform="translate(448 72) scale(.73 .90)">
+<rect x="4" y="22" width="86" height="48" rx="8" fill="#151E29" stroke="#FFA114"/><circle cx="17" cy="34" r="3" fill="#FFA114"/><text x="47" y="49" text-anchor="middle" class="m" font-size="8" fill="#F2F4F7">SEARCH</text><text x="47" y="61" text-anchor="middle" class="m" font-size="7" fill="#AAB4C0">FILTERS</text>
+<path d="M91 46H122" stroke="#FFA114" stroke-width="1.8"/><path d="M116 41l6 5-6 5" stroke="#FFA114" fill="none" stroke-width="1.8"/>
+<rect x="126" y="18" width="104" height="58" rx="9" fill="#1E2631" stroke="#FA6410" stroke-width="1.5"/><text x="178" y="42" text-anchor="middle" class="m" font-size="10" fill="#F2F4F7">DJANGO</text><text x="178" y="58" text-anchor="middle" class="m" font-size="7" fill="#FFA114">VIEWS / FORMS</text>
+<path d="M231 46H264" stroke="#FA6410" stroke-width="1.8"/><path d="M258 41l6 5-6 5" stroke="#FA6410" fill="none" stroke-width="1.8"/>
+<rect x="268" y="18" width="85" height="58" rx="9" fill="#151E29" stroke="#FFA114"/><ellipse cx="310" cy="32" rx="23" ry="7" fill="none" stroke="#FFA114"/><path d="M287 32v23c0 9 46 9 46 0V32M287 43c0 9 46 9 46 0" fill="none" stroke="#FFA114"/><text x="310" y="68" text-anchor="middle" class="m" font-size="7" fill="#F2F4F7">MODELS / DB</text>
+<path d="M310 77V113H178V139" fill="none" stroke="#46515F" stroke-width="1.5" stroke-dasharray="4 5"/>
+<rect x="102" y="142" width="152" height="69" rx="9" fill="#151E29" stroke="#46515F"/><path d="M117 158h118M117 171h118M117 184h78" stroke="#AAB4C0" stroke-width="3" stroke-linecap="round" opacity=".65"/><rect x="215" y="178" width="23" height="17" rx="3" fill="#FFA114" opacity=".9"/><text x="178" y="230" text-anchor="middle" class="m" font-size="8" fill="#FFA114">SERVER-RENDERED TEMPLATES</text>
+</g></svg>
