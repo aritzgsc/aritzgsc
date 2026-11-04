@@ -1,45 +1,33 @@
-# Sistema de identidad — Aritz González × Quemando Tokens
+# Sistema visual — Aritz González × Quemando Tokens
 
 ## Dirección
 
-Una identidad personal coordinada con la de [Quemando Tokens](https://github.com/QuemandoTokenss), sin copiar su logotipo ni presentar la marca del equipo como marca personal. La voz de Aritz es técnica, directa y colaborativa: **entender el sistema, construir con criterio y verificar el resultado**.
+Identidad personal coordinada con la de [Quemando Tokens](https://github.com/QuemandoTokenss), sin reutilizar su logotipo, llama ni ilustraciones. La voz de Aritz es técnica, directa y colaborativa: **entender el sistema, construir con criterio y verificar lo que funciona**.
 
-## Paleta compartida
+## Paleta
 
-| Token | Hex | Uso |
-|---|---|---|
-| Carbón | `#0D1117` | Fondo principal |
-| Carbón elevado | `#121822` | Superficies y profundidad |
-| Brasa | `#FFA114` | Señal, jerarquía y foco |
-| Llama | `#FA6410` | Acentos, conexiones y luz |
-| Núcleo | `#DE1421` | Extremo cálido del degradado |
-| Texto | `#F2F4F7` | Titulares y contenido principal |
-| Texto secundario | `#B8C2CE` | Descripciones |
-| Estructura | `#354151` | Bordes, retículas y circuitos |
+- Carbón `#0D1117` y carbón elevado `#121822` para fondos.
+- Brasa `#FFA114`, llama `#FA6410` y núcleo `#DE1421` para señales y jerarquía.
+- Papel `#F2F4F7`, gris `#B8C2CE` y estructura `#354151`.
 
-## Tipografía
+## Tipografía y composición
 
-- Sans-serif para titulares y lectura.
-- Monoespaciada para índices, etiquetas y metadatos técnicos.
-- Fuentes del sistema; sin descargas ni dependencias externas.
+- Sans-serif para titulares y lectura; monoespaciada para índices y metadatos.
+- Ritmo editorial: imagen amplia, texto breve, separadores finos y bloques narrativos.
+- Evitar tablas de contenido, mosaicos rígidos de badges y contadores de actividad.
+- En GitHub se usa HTML semántico permitido por el renderizador: `div`, `p`, `h3`, `img`, `a`, `br`; no se depende de CSS incrustado ni scripts.
 
-## Elementos
+## Diagramas
 
-- Circuitos finos, retículas, nodos y señales animadas.
-- Degradados brasa–llama–núcleo con uso medido.
-- Recursos SVG creados para el perfil; no se reutiliza el logo ni el arte de Quemando Tokens.
-- Movimiento con propósito y respeto a `prefers-reduced-motion`.
+- `workflow-animated.svg`: ciclo conectado de entender, diseñar, construir y verificar, con intención y resultado de cada fase.
+- `tech-stack.svg`: mapa por familias tecnológicas con contexto de uso y marcas locales.
+- `contact-animated.svg`: CTA real y único, enlazado a GitHub; no finge un email ni un perfil de LinkedIn.
+- `project-*.svg`: diagramas de arquitectura/flujo de los seis proyectos, no capturas falsas.
 
 ## Reglas editoriales
 
-- No incluir contadores, porcentajes, estrellas ni estadísticas de actividad no verificadas.
-- Proyectos personales y académicos diferenciados; trabajos de equipo etiquetados como tales.
-- Responsabilidad principal de desarrollo expresada sin alterar historiales Git ni borrar el contexto colectivo.
-- El portfolio se considera publicado solo cuando GitHub Pages responda y se haya comprobado.
-
-## Ilustración técnica y tecnologías
-
-- Las seis fichas SVG describen el flujo de cada proyecto: entrada, procesamiento, componentes y persistencia cuando está documentado. No simulan capturas reales ni inventan pantallas funcionales.
-- Las tecnologías se presentan como una librería de marcas con contexto breve de uso. Las marcas publicadas por Simple Icons conservan su forma y color; los conceptos sin marca oficial usan pictogramas originales identificados por el nombre.
-- Las mismas piezas de identidad (retícula, circuito, nodos, superficies carbón y degradado brasa) se reutilizan en GitHub y portfolio.
-- La presencia de un logo significa que la tecnología aparece en los proyectos; no indica certificación ni nivel de dominio.
+- Solo seis proyectos, distinguiendo el personal de los académicos y los de equipo.
+- La responsabilidad principal de desarrollo se comunica sin alterar historial Git ni ocultar colaboración.
+- La presencia de una tecnología significa uso documentado, no certificación ni dominio homogéneo.
+- Las marcas conservan su identidad; los pictogramas propios se identifican como conceptuales.
+- No afirmar publicación del portfolio hasta que GitHub Pages esté disponible y verificado.

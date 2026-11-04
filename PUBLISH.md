@@ -1,18 +1,16 @@
-# Publicar el nuevo perfil de GitHub
+# Publicar el perfil de GitHub
 
-El repositorio especial de perfil ya existe: [`aritzgsc/aritzgsc`](https://github.com/aritzgsc/aritzgsc). Es público y utiliza la rama `main`. No crees otro repositorio.
+El repositorio especial ya existe: [`aritzgsc/aritzgsc`](https://github.com/aritzgsc/aritzgsc), público, rama `main`. No crees otro.
 
-## Qué tienes que copiar
+## Qué copiar
 
-Este paquete contiene exclusivamente la nueva parte de GitHub. En el repositorio `aritzgsc/aritzgsc`:
+1. Sustituye el `README.md` de la raíz por `01_GITHUB_PROFILE/README.md`.
+2. Sustituye la carpeta `assets/` por `01_GITHUB_PROFILE/assets/`, incluyendo `assets/tech-icons/`.
+3. Revisa el diff, confirma que todos los recursos están en el repositorio y realiza el commit/push desde tu equipo.
+4. Abre `https://github.com/aritzgsc` y comprueba las animaciones, las tarjetas y los enlaces.
+5. Opcional: en Settings → General → Social preview, sube `assets/social-preview.png`.
 
-1. Sustituye el `README.md` de la raíz por el `README.md` de este paquete.
-2. Sustituye el contenido del directorio `assets/` por el directorio `assets/` incluido aquí. El README nuevo solo utiliza los recursos de esa carpeta.
-3. Revisa el diff antes de hacer commit. No hace falta instalar dependencias, compilar nada ni añadir workflows.
-4. Haz commit y push desde tu equipo cuando hayas revisado el resultado.
-5. Abre `https://github.com/aritzgsc` y comprueba las imágenes, enlaces y animaciones.
-
-## Estructura que debe quedar en GitHub
+## Estructura de publicación
 
 ```text
 aritzgsc/
@@ -26,29 +24,23 @@ aritzgsc/
     ├── project-remotejobs.svg
     ├── project-deustotrips.svg
     ├── project-elroble.svg
-    ├── focus-dark.svg
     ├── workflow-animated.svg
+    ├── tech-stack.svg
+    ├── contact-animated.svg
     ├── community.svg
-    ├── footer-animated.svg
     ├── social-preview.svg
-    └── social-preview.png
+    ├── social-preview.png
+    └── tech-icons/
+        └── iconos locales (22 tecnologías)
 ```
 
-## Imagen de vista previa del repositorio
+## Compatibilidad y marca
 
-Opcionalmente, puedes configurar la imagen social del repositorio especial:
+- El README usa HTML compatible con el renderizador de GitHub; no necesita CSS incrustado, JavaScript ni un proceso de compilación.
+- No utiliza tablas para distribuir proyectos o tecnologías. Las fichas alternan texto e ilustración y los enlaces llevan a los repositorios.
+- Los SVG son originales y siguen el lenguaje de Quemando Tokens sin reutilizar su logotipo, llama o ilustraciones.
+- Las animaciones no dependen de servicios externos.
+- El perfil no usa contadores, estadísticas ni porcentajes de habilidad.
+- Las tecnologías reflejan uso documentado, no certificaciones ni un nivel homogéneo de dominio.
 
-1. Abre `aritzgsc/aritzgsc`.
-2. Entra en **Settings → General → Social preview**.
-3. Pulsa **Edit** y sube `assets/social-preview.png`.
-4. Guarda los cambios.
-
-La imagen no sustituye al README: se utiliza al compartir el enlace del repositorio.
-
-## Notas importantes
-
-- Los SVG son ilustraciones originales para este perfil. Toman como referencia la paleta y el lenguaje gráfico de Quemando Tokens, pero no reutilizan su logotipo ni sus ilustraciones.
-- Las animaciones están integradas en SVG: no hay JavaScript, contadores, estadísticas inventadas ni servicios de terceros necesarios para mostrar el perfil.
-- Las seis tarjetas enlazan a los repositorios reales. Los proyectos académicos de equipo se identifican como tales.
-- El portfolio personal no se presenta como publicado; no se incluye una URL de demo que no haya sido verificada.
-- No he realizado cambios en tu cuenta ni he hecho push. La publicación final la haces tú tras revisar el contenido.
+El portfolio no se presenta como publicado hasta que GitHub Pages esté disponible y verificado. No se ha hecho push ni se ha modificado la cuenta.
