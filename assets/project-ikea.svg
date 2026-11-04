@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280" role="img" aria-labelledby="t d">
+<title id="t">IKEA App</title><desc id="d">ACADEMIC · TEAM PROJECT. A mobile-first furniture recognition prototype with a remote model and local visual fallback. Technical illustration.</desc>
+<style>
+  .bg{fill:#101610}.panel{fill:#172119;stroke:#304034;stroke-width:1.5}
+  .title{fill:#F1F0E8;font:700 29px 'DejaVu Sans',Arial,sans-serif;letter-spacing:-.7px}
+  .kicker{fill:#D5FF65;font:700 11px 'DejaVu Sans Mono',monospace;letter-spacing:2px}
+  .body{fill:#B7C2B8;font:14px 'DejaVu Sans',Arial,sans-serif}
+  .muted{fill:#829087;font:11px 'DejaVu Sans Mono',monospace;letter-spacing:.7px}
+  .tag{fill:#1E2D22;stroke:#425540;stroke-width:1}.tagtext{fill:#8ECFB5;font:10px 'DejaVu Sans Mono',monospace}
+  .wire{fill:none;stroke:#8ECFB5;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;opacity:.72}
+  .wire2{fill:none;stroke:#D5FF65;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
+  .node{fill:#D5FF65}.node2{fill:#8ECFB5}
+</style>
+<rect class="bg" width="640" height="280" rx="20"/>
+<rect class="panel" x="1" y="1" width="638" height="278" rx="19"/>
+<text class="kicker" x="30" y="35">02  /  ACADEMIC · TEAM PROJECT</text>
+<text class="title" x="30" y="91">IKEA App</text>
+<text class="body" x="30" y="148">A mobile-first furniture recognition prototype</text><text class="body" x="30" y="171">with a remote model and local visual fallback.</text>
+<rect class="tag" x="30" y="222" width="69" height="23" rx="11.5"/><text class="tagtext" x="40" y="237">FASTAPI</text><rect class="tag" x="107" y="222" width="90" height="23" rx="11.5"/><text class="tagtext" x="117" y="237">YOLO-WORLD</text><rect class="tag" x="205" y="222" width="76" height="23" rx="11.5"/><text class="tagtext" x="215" y="237">OPENCLIP</text><rect class="tag" x="289" y="222" width="55" height="23" rx="11.5"/><text class="tagtext" x="299" y="237">FAISS</text>
+<path d="M390 24 V256" stroke="#344338" stroke-width="1"/>
+<g transform="translate(398 28)">
+<rect x="12" y="22" width="92" height="140" rx="12" fill="#1E2D22" stroke="#8ECFB5" stroke-width="1.4"/>
+<rect x="21" y="34" width="74" height="93" rx="6" fill="#101610" stroke="#425540"/>
+<path d="M36 100 L45 78 L57 88 L67 57 L83 100" fill="none" stroke="#8ECFB5" stroke-width="2"/>
+<rect x="31" y="48" width="55" height="54" rx="2" fill="none" stroke="#D5FF65" stroke-dasharray="4 3" stroke-width="1.4"/>
+<circle cx="58" cy="140" r="4" fill="#D5FF65"/>
+<path d="M112 91 H134 M134 42 V142 M134 42 H151 M134 91 H151 M134 142 H151" class="wire"/>
+<g><rect x="151" y="28" width="79" height="28" rx="6" fill="#1E2D22" stroke="#D5FF65"/><rect x="151" y="77" width="79" height="28" rx="6" fill="#1E2D22" stroke="#8ECFB5"/><rect x="151" y="126" width="79" height="28" rx="6" fill="#1E2D22" stroke="#8ECFB5"/>
+<g font-family="DejaVu Sans Mono" font-size="9" text-anchor="middle"><text x="190" y="46" fill="#D5FF65">GEMINI</text><text x="190" y="95" fill="#8ECFB5">YOLO / CLIP</text><text x="190" y="144" fill="#8ECFB5">FAISS</text></g></g>
+<path d="M190 56 V77 M190 105 V126" class="wire2"/>
+<text x="118" y="184" fill="#829087" font-family="DejaVu Sans Mono" font-size="8" text-anchor="middle">HYBRID VISION</text>
+<path d="M18 208 H222" stroke="#344338"/><text x="18" y="229" fill="#D5FF65" font-family="DejaVu Sans Mono" font-size="9">CAMERA → EMBEDDING → SEARCH</text>
+</g>
+<text class="muted" x="30" y="265">ARITZ GONZÁLEZ  ·  BUILD WITH INTENT</text>
+</svg>
