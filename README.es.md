@@ -33,12 +33,12 @@
 <p><img src="./assets/profile/divider.svg" width="100%" height="1" alt=""></p>
 
 <p>
-<a href="https://aritzgsc.pages.dev/#lunar"><picture><source media="(max-width: 899px) and (prefers-reduced-motion: no-preference)" srcset="./assets/profile/lunar-m.svg"><source media="(max-width: 899px)" srcset="./assets/profile/lunar-m.webp"><source media="(prefers-reduced-motion: no-preference)" srcset="./assets/profile/lunar.svg"><img src="./assets/profile/lunar.webp" width="100%" alt="SITE REGRET · NASA Space Apps Bilbao. Luz y visibilidad de la Tierra en dos puntos. Relieve y tiempos de ejemplo."></picture></a>
+<a href="https://aritzgsc.pages.dev/#lunar"><picture><source media="(max-width: 899px) and (prefers-reduced-motion: no-preference)" srcset="./assets/profile/lunar-m.svg"><source media="(max-width: 899px)" srcset="./assets/profile/lunar-m.webp"><source media="(prefers-reduced-motion: no-preference)" srcset="./assets/profile/lunar.svg"><img src="./assets/profile/lunar.webp" width="100%" alt="Site Regret · NASA Space Apps Bilbao. Luz y visibilidad de la Tierra en dos puntos. Relieve y tiempos de ejemplo."></picture></a>
 </p>
 
 <p><strong>Una sola cresta puede dejar a oscuras la zona de alunizaje.</strong> En NASA Space Apps Bilbao ayudé a diseñar y revisar un comparador de dos puntos de la Luna. Buscábamos los momentos con luz solar y visión directa de la Tierra. También produje los vídeos del equipo.</p>
 
-<p><a href="https://aritzgsc.pages.dev/#lunar"><strong>Comparar dos zonas en SITE REGRET ↗︎</strong></a></p>
+<p><a href="https://aritzgsc.pages.dev/#lunar"><strong>Comparar dos zonas en Site Regret ↗︎</strong></a></p>
 
 <p><img src="./assets/profile/divider.svg" width="100%" height="1" alt=""></p>
 

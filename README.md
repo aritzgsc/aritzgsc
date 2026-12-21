@@ -33,12 +33,12 @@
 <p><img src="./assets/profile/divider.svg" width="100%" height="1" alt=""></p>
 
 <p>
-<a href="https://aritzgsc.pages.dev/en/#lunar"><picture><source media="(max-width: 899px) and (prefers-reduced-motion: no-preference)" srcset="./assets/profile/lunar-m.svg"><source media="(max-width: 899px)" srcset="./assets/profile/lunar-m.webp"><source media="(prefers-reduced-motion: no-preference)" srcset="./assets/profile/lunar.svg"><img src="./assets/profile/lunar.webp" width="100%" alt="SITE REGRET · NASA Space Apps Bilbao. Sunlight and Earth visibility at two sites. Illustrative terrain and times."></picture></a>
+<a href="https://aritzgsc.pages.dev/en/#lunar"><picture><source media="(max-width: 899px) and (prefers-reduced-motion: no-preference)" srcset="./assets/profile/lunar-m.svg"><source media="(max-width: 899px)" srcset="./assets/profile/lunar-m.webp"><source media="(prefers-reduced-motion: no-preference)" srcset="./assets/profile/lunar.svg"><img src="./assets/profile/lunar.webp" width="100%" alt="Site Regret · NASA Space Apps Bilbao. Sunlight and Earth visibility at two sites. Illustrative terrain and times."></picture></a>
 </p>
 
 <p><strong>A single ridge can change where you land.</strong> At NASA Space Apps Bilbao, I helped design and review a tool for comparing lunar landing sites. We looked for windows with both sunlight and a clear view of Earth. I also produced the team’s videos.</p>
 
-<p><a href="https://aritzgsc.pages.dev/en/#lunar"><strong>Compare landing sites in SITE REGRET ↗︎</strong></a></p>
+<p><a href="https://aritzgsc.pages.dev/en/#lunar"><strong>Compare landing sites in Site Regret ↗︎</strong></a></p>
 
 <p><img src="./assets/profile/divider.svg" width="100%" height="1" alt=""></p>
 
