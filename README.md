@@ -38,7 +38,7 @@
 
 <p><strong>A single ridge can change where you land.</strong> At NASA Space Apps Bilbao, I helped design and review a tool for comparing lunar landing sites. We looked for windows with both sunlight and a clear view of Earth. I also produced the team’s videos.</p>
 
-<p><a href="https://aritzgsc.pages.dev/en/#lunar"><strong>Compare landing sites in Site Regret ↗︎</strong></a></p>
+<p><a href="https://aritzgsc.pages.dev/en/#lunar"><strong>Compare landing sites in Site Regret ↗︎</strong></a> &nbsp;·&nbsp; <a href="https://github.com/QuemandoTokenss/NASA-2026">Source code</a> &nbsp;·&nbsp; <a href="https://site-regret.vercel.app">Website</a></p>
 
 <p><img src="./assets/profile/divider.svg" width="100%" height="1" alt=""></p>
 

@@ -38,7 +38,7 @@
 
 <p><strong>Una sola cresta puede dejar a oscuras la zona de alunizaje.</strong> En NASA Space Apps Bilbao ayudé a diseñar y revisar un comparador de dos puntos de la Luna. Buscábamos los momentos con luz solar y visión directa de la Tierra. También produje los vídeos del equipo.</p>
 
-<p><a href="https://aritzgsc.pages.dev/#lunar"><strong>Comparar dos zonas en Site Regret ↗︎</strong></a></p>
+<p><a href="https://aritzgsc.pages.dev/#lunar"><strong>Comparar dos zonas en Site Regret ↗︎</strong></a> &nbsp;·&nbsp; <a href="https://github.com/QuemandoTokenss/NASA-2026">Código fuente</a> &nbsp;·&nbsp; <a href="https://site-regret.vercel.app">Sitio web</a></p>
 
 <p><img src="./assets/profile/divider.svg" width="100%" height="1" alt=""></p>
 
