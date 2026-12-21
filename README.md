@@ -1,136 +1,71 @@
-<div align="center">
+<p>
+<a href="https://aritzgsc.pages.dev/en/"><picture><source media="(max-width: 899px)" srcset="./assets/profile/aritz-m-en.webp"><img src="./assets/profile/aritz-en.webp" width="100%" alt="Aritz González Santa Cruz · Vitoria-Gasteiz. I study Computer Engineering at Deusto. I focus on automation, applied AI and systems integration. Open my portfolio."></picture></a>
+</p>
 
-<img src="./assets/hero-animated.svg" width="100%" alt="Aritz González. Ingeniería de software, IA aplicada y sistemas con agentes. Entender el sistema. Construir con criterio." />
+<p align="center"><a href="https://aritzgsc.pages.dev/en/"><strong>Portfolio</strong></a> · <a href="https://aritzgsc.pages.dev/cv-en.pdf">CV (PDF)</a> · <a href="https://www.linkedin.com/in/aritzgsc">LinkedIn</a> · <a href="./README.es.md"><strong>Español</strong></a></p>
 
-<p><a href="https://github.com/aritzgsc">GITHUB / @ARITZGSC</a> &nbsp;·&nbsp; <a href="https://github.com/QuemandoTokenss">QUEMANDO TOKENS</a> &nbsp;·&nbsp; UNIVERSIDAD DE DEUSTO</p>
+<h2>About me</h2>
 
-<sub><a href="#sobre-mí">SOBRE MÍ</a> &nbsp;·&nbsp; <a href="#proyectos">PROYECTOS</a> &nbsp;·&nbsp; <a href="#stack-técnico">STACK</a> &nbsp;·&nbsp; <a href="#cómo-trabajo">MÉTODO</a> &nbsp;·&nbsp; <a href="#comunidad">COMUNIDAD</a> &nbsp;·&nbsp; <a href="#contacto">CONTACTO</a></sub>
+<p>I’m a third-year Computer Engineering student at Deusto’s Bilbao campus. I like tracing what happens between pressing a button and seeing the result. Outside class, I’m automating parts of my video editing workflow with reusable templates.</p>
 
-</div>
+<p>I joined <a href="https://github.com/QuemandoTokenss"><strong>Quemando Tokens ↗︎</strong></a> for the NASA Space Apps Challenge in Bilbao.</p>
 
-<img src="./assets/divider-animated.svg" width="100%" alt="" />
+<h2>Projects</h2>
 
-<p><sub>01 / ABOUT</sub></p>
+<p>
+<a href="https://aritzgsc.pages.dev/en/#raspi"><picture><source media="(max-width: 899px) and (prefers-reduced-motion: no-preference)" srcset="./assets/profile/raspi-m.svg"><source media="(max-width: 899px)" srcset="./assets/profile/raspi-m.webp"><source media="(prefers-reduced-motion: no-preference)" srcset="./assets/profile/raspi.svg"><img src="./assets/profile/raspi.webp" width="100%" alt="Hey Raspi · A Raspberry Pi sends a voice command to the lamp over MQTT and waits for a reply. Open the 3D demo."></picture></a>
+</p>
 
-### Sobre mí
+<p><strong>“Turn on the light.”</strong> I led the implementation of our team’s voice assistant. The Raspberry Pi sends the command over MQTT and waits for the ESP32 to reply before saying “done”.</p>
 
-**Estudiante de 3.º de Ingeniería Informática en la Universidad de Deusto. Me interesa construir software y entender qué ocurre entre las piezas.**
+<p><a href="https://aritzgsc.pages.dev/en/#raspi"><strong>Turn on the light in Hey Raspi ↗︎</strong></a> &nbsp;·&nbsp; <a href="https://github.com/aritzgsc/Hey_Raspi">Source code</a></p>
 
-Disfruto trabajando en sistemas completos: cómo se comunican sus componentes, dónde vive el estado, cómo se mueven los datos y qué decisiones hacen que una solución sea clara, mantenible y verificable.
+<p><img src="./assets/profile/divider.svg" width="100%" height="1" alt=""></p>
 
-Mi foco combina **ingeniería de software, inteligencia artificial aplicada, visión artificial y herramientas basadas en agentes**. Me interesa llevar modelos y herramientas a sistemas concretos: conectar datos, servicios e interfaces sin tratar la IA como una capa mágica.
+<p>
+<a href="https://aritzgsc.pages.dev/en/#ikea"><picture><source media="(max-width: 899px) and (prefers-reduced-motion: no-preference)" srcset="./assets/profile/ikea-m.svg"><source media="(max-width: 899px)" srcset="./assets/profile/ikea-m.webp"><source media="(prefers-reduced-motion: no-preference)" srcset="./assets/profile/ikea.svg"><img src="./assets/profile/ikea.webp" width="100%" alt="IKEA App · From a photo to the catalogue. Explore visual search."></picture></a>
+</p>
 
-En los seis proyectos documentados he asumido la **responsabilidad principal del desarrollo y la supervisión técnica**. Cuando el trabajo es académico y compartido, mantengo explícito su contexto de equipo y el historial real de cada repositorio.
+<p><strong>One photo, two ways to find the chair.</strong> I built the mobile web app and the visual search service. If Gemini fails, the service searches a local index. Both paths use the same product page.</p>
 
-<img src="./assets/divider-animated.svg" width="100%" alt="" />
+<p><a href="https://aritzgsc.pages.dev/en/#ikea"><strong>Try visual search in IKEA App ↗︎</strong></a> &nbsp;·&nbsp; <a href="https://github.com/aritzgsc/IKEA_App">Source code</a></p>
 
-<p><sub>02 / SELECTED WORK</sub></p>
+<p><img src="./assets/profile/divider.svg" width="100%" height="1" alt=""></p>
 
-### Proyectos
+<p>
+<a href="https://aritzgsc.pages.dev/en/#lunar"><picture><source media="(max-width: 899px) and (prefers-reduced-motion: no-preference)" srcset="./assets/profile/lunar-m.svg"><source media="(max-width: 899px)" srcset="./assets/profile/lunar-m.webp"><source media="(prefers-reduced-motion: no-preference)" srcset="./assets/profile/lunar.svg"><img src="./assets/profile/lunar.webp" width="100%" alt="SITE REGRET · NASA Space Apps Bilbao. Sunlight and Earth visibility at two sites. Illustrative terrain and times."></picture></a>
+</p>
 
-Seis proyectos. Distintos problemas, arquitecturas y decisiones técnicas. Las fichas visuales resumen el flujo; los repositorios contienen el código y el detalle.
+<p><strong>A single ridge can change where you land.</strong> At NASA Space Apps Bilbao, I helped design and review a tool for comparing lunar landing sites. We looked for windows with both sunlight and a clear view of Earth. I also produced the team’s videos.</p>
 
-<div>
-  <a href="https://github.com/aritzgsc/OpenCode_Config"><img src="./assets/project-opencode.svg" width="100%" alt="OpenCode Config: entorno modular para agentes especializados, delegación, herramientas MCP y automatización local." /></a>
-  <h3>01 / OpenCode Config — herramientas para desarrollo con agentes</h3>
-  <p>Entorno personal y extensible de OpenCode para Windows. Reúne agentes especializados, reglas globales, comandos y skills reutilizables, plugins JavaScript, integraciones MCP/Playwright y automatización con PowerShell. La configuración compartida se separa de los valores sensibles locales.</p>
-  <p><sub>PERSONAL · OpenCode · JavaScript · PowerShell · MCP · Playwright · ntfy</sub></p>
-  <p><a href="https://github.com/aritzgsc/OpenCode_Config">Explorar repositorio ↗</a></p>
-</div>
+<p><a href="https://aritzgsc.pages.dev/en/#lunar"><strong>Compare landing sites in SITE REGRET ↗︎</strong></a></p>
 
-<img src="./assets/divider-animated.svg" width="100%" alt="" />
+<p><img src="./assets/profile/divider.svg" width="100%" height="1" alt=""></p>
 
-<div>
-  <a href="https://github.com/aritzgsc/IKEA_App"><img align="right" src="./assets/project-ikea.svg" width="48%" alt="IKEA App: prototipo de reconocimiento visual híbrido con Gemini y pipeline local YOLO-World, OpenCLIP y FAISS." /></a>
-  <h3>02 / IKEA App — reconocimiento visual e interacción móvil</h3>
-  <p>Prototipo académico de compra interactiva. Combina cámara y sensores del móvil con una arquitectura híbrida: Gemini como motor remoto y una ruta local basada en YOLO-World, OpenCLIP y FAISS para detectar y recuperar productos a partir de imágenes.</p>
-  <p><sub>ACADÉMICO · EQUIPO · Python · FastAPI · Gemini · YOLO-World · OpenCLIP · FAISS</sub></p>
-  <p><a href="https://github.com/aritzgsc/IKEA_App">Explorar repositorio ↗</a></p>
-  <br clear="right" />
-</div>
+<p>
+<a href="https://aritzgsc.pages.dev/en/#travel"><picture><source media="(max-width: 899px) and (prefers-reduced-motion: no-preference)" srcset="./assets/profile/travel-m.svg"><source media="(max-width: 899px)" srcset="./assets/profile/travel-m.webp"><source media="(prefers-reduced-motion: no-preference)" srcset="./assets/profile/travel.svg"><img src="./assets/profile/travel.webp" width="100%" alt="ConMiAutocaravana · An example route connects three stops. Open the 3D demo."></picture></a>
+</p>
 
-<img src="./assets/divider-animated.svg" width="100%" alt="" />
+<p><strong>How many pins do you need for three visits to the same place?</strong> One. I’m turning my family’s travel diary into a multilingual guide. I kept places and visits separate so each pin can hold stories from different trips.</p>
 
-<div>
-  <a href="https://github.com/aritzgsc/DeustoCommerce"><img align="left" src="./assets/project-deustocommerce.svg" width="48%" alt="DeustoCommerce: módulos de administración C y cliente-servidor C++ con persistencia SQLite." /></a>
-  <h3>03 / DeustoCommerce — sistema modular de comercio</h3>
-  <p>Simulación académica de una plataforma de comercio. Separa administración en C y componentes cliente/servidor en C++; trabaja catálogo, inventario, concurrencia, tareas de servidor y comunicaciones protegidas, con SQLite como persistencia.</p>
-  <p><sub>ACADÉMICO · EQUIPO · C · C++ · SQLite · OpenSSL · libsodium · libcurl</sub></p>
-  <p><a href="https://github.com/aritzgsc/DeustoCommerce">Explorar repositorio ↗</a></p>
-  <br clear="left" />
-</div>
+<p><a href="https://aritzgsc.pages.dev/en/#travel"><strong>Plan a route in ConMiAutocaravana ↗︎</strong></a></p>
 
-<img src="./assets/divider-animated.svg" width="100%" alt="" />
+<p><img src="./assets/profile/divider.svg" width="100%" height="1" alt=""></p>
 
-<div>
-  <a href="https://github.com/aritzgsc/Remote_Jobs_IW"><img align="right" src="./assets/project-remotejobs.svg" width="48%" alt="Remote Jobs: aplicación Django con filtros combinables, perfiles, autenticación y ofertas guardadas." /></a>
-  <h3>04 / Remote Jobs — búsqueda de empleo junior</h3>
-  <p>Aplicación académica Django para explorar ofertas junior y prácticas. Incluye filtros combinables, ordenación y paginación, perfiles, ofertas guardadas, autenticación configurable y gestión de entidades desde Django Admin.</p>
-  <p><sub>ACADÉMICO · EQUIPO · Python · Django · SQLite · django-allauth · HTML · CSS</sub></p>
-  <p><a href="https://github.com/aritzgsc/Remote_Jobs_IW">Explorar repositorio ↗</a></p>
-  <br clear="right" />
-</div>
+<p>
+<a href="https://aritzgsc.pages.dev/en/#cohumi"><picture><source media="(max-width: 899px) and (prefers-reduced-motion: no-preference)" srcset="./assets/profile/cohumi-m.svg"><source media="(max-width: 899px)" srcset="./assets/profile/cohumi-m.webp"><source media="(prefers-reduced-motion: no-preference)" srcset="./assets/profile/cohumi.svg"><img src="./assets/profile/cohumi.webp" width="100%" alt="Cohumi · Ana and Leo swap chores after agreeing to the change. Fictional data."></picture></a>
+</p>
 
-<img src="./assets/divider-animated.svg" width="100%" alt="" />
+<p><strong>Whose turn is it to water the plants?</strong> I’m building an app for flatmates to share chores, shopping lists and expenses. If Ana offers to swap with Leo, each keeps their original chore until both agree.</p>
 
-<div>
-  <a href="https://github.com/aritzgsc/DeustoTrips-Equipo-11"><img align="left" src="./assets/project-deustotrips.svg" width="48%" alt="DeustoTrips: aplicación Java Swing para viajes y alojamientos con arquitectura cliente-servidor y MariaDB." /></a>
-  <h3>05 / DeustoTrips — gestión de viajes y alojamientos</h3>
-  <p>Aplicación de escritorio académica en Java Swing. Gestiona viajes y alojamientos mediante una interfaz modular, búsqueda y flujos de reserva; evolucionó hacia una arquitectura cliente-servidor con persistencia MariaDB. Los pagos permanecen simulados.</p>
-  <p><sub>ACADÉMICO · EQUIPO · Java · Swing · MariaDB · SQL</sub></p>
-  <p><a href="https://github.com/aritzgsc/DeustoTrips-Equipo-11">Explorar repositorio ↗</a></p>
-  <br clear="left" />
-</div>
+<p><a href="https://aritzgsc.pages.dev/en/#cohumi"><strong>Swap chores in Cohumi ↗︎</strong></a></p>
 
-<img src="./assets/divider-animated.svg" width="100%" alt="" />
+<h2>Tech stack</h2>
 
-<div>
-  <a href="https://github.com/aritzgsc/Prototipo_Web_Restaurante"><img align="right" src="./assets/project-elroble.svg" width="48%" alt="El Roble de Aritz: sitio web académico multipágina y responsive con interacciones CSS." /></a>
-  <h3>06 / El Roble de Aritz — experiencia web estática</h3>
-  <p>Prototipo académico multipágina para un restaurante ficticio: portada, carta, experiencia gastronómica y formulario visual de reservas. Estructura semántica HTML, estilos responsive e interacciones realizadas con CSS.</p>
-  <p><sub>ACADÉMICO · HTML · CSS · DISEÑO RESPONSIVE</sub></p>
-  <p><a href="https://github.com/aritzgsc/Prototipo_Web_Restaurante">Explorar repositorio ↗</a></p>
-  <br clear="right" />
-</div>
+<p>
+<a href="https://aritzgsc.pages.dev/en/#about"><picture><source media="(max-width: 899px) and (prefers-reduced-motion: no-preference)" srcset="./assets/profile/stack-m-en.svg"><source media="(max-width: 899px)" srcset="./assets/profile/stack-m-en.webp"><source media="(prefers-reduced-motion: no-preference)" srcset="./assets/profile/stack-en.svg"><img src="./assets/profile/stack-en.webp" width="100%" alt="Web and mobile · Flutter, Astro, TypeScript, Three.js. Applied AI · Python, PyTorch, Gemini, OpenCLIP. Services and data · FastAPI, Java, Spring, PostgreSQL. Integration · Raspberry Pi, C++, Docker, Playwright."></picture></a>
+</p>
 
-<img src="./assets/divider-animated.svg" width="100%" alt="" />
+<p>For <a href="https://github.com/aritzgsc/Ecoembes_DS-13"><strong>Ecoembes</strong></a>, I connected a Spring Boot service to a recycling plant over TCP and wrote the integration tests. The other plant used REST.</p><p>The code for my <a href="https://github.com/aritzgsc/Portfolio"><strong>portfolio</strong></a> shows how I built the models on this page with Three.js.</p>
 
-<p><sub>03 / TECHNOLOGY</sub></p>
-
-### Stack técnico
-
-<img src="./assets/tech-stack.svg" width="100%" alt="Stack tecnológico agrupado en lenguajes, aplicaciones y datos, e IA aplicada y herramientas de agentes." />
-
-<sub>Las tecnologías aparecen porque se han utilizado en proyectos; no representan certificaciones ni un nivel homogéneo de dominio. Los pictogramas conceptuales no son logotipos oficiales.</sub>
-
-<img src="./assets/divider-animated.svg" width="100%" alt="" />
-
-<p><sub>04 / METHOD</sub></p>
-
-### Cómo trabajo
-
-<img src="./assets/workflow-animated.svg" width="100%" alt="Flujo de trabajo conectado: entender problema y restricciones, diseñar responsabilidades e interfaces, construir e integrar componentes, y verificar mediante pruebas y evidencias." />
-
-Mi proceso no consiste en seguir una receta rígida. Es un ciclo de ingeniería: **entender el contexto, diseñar las conexiones, construir una solución coherente y verificar qué funciona de verdad**. Si una prueba revela un problema, vuelvo a la fase que haga falta.
-
-<img src="./assets/divider-animated.svg" width="100%" alt="" />
-
-<p><sub>05 / COMMUNITY</sub></p>
-
-### Comunidad
-
-<a href="https://github.com/QuemandoTokenss"><img src="./assets/community.svg" width="100%" alt="Quemando Tokens: equipo independiente de estudiantes de ingeniería centrado en software, inteligencia artificial y proyectos colaborativos." /></a>
-
-Formo parte de **[Quemando Tokens](https://github.com/QuemandoTokenss)**, un equipo independiente de estudiantes de ingeniería con el que comparto el interés por el software, la inteligencia artificial y construir proyectos en equipo.
-
-<img src="./assets/divider-animated.svg" width="100%" alt="" />
-
-<p><sub>06 / CONTACT</sub></p>
-
-### Contacto
-
-<a href="https://github.com/aritzgsc"><img src="./assets/contact-animated.svg" width="100%" alt="Explora el trabajo de Aritz González en GitHub: código, decisiones técnicas y documentación en github.com/aritzgsc." /></a>
-
-<p align="center"><a href="https://github.com/aritzgsc"><strong>EXPLORAR GITHUB / @ARITZGSC ↗</strong></a></p>
-
-<p align="center"><sub>Proyectos personales y académicos · Universidad de Deusto · País Vasco</sub></p>
+<p align="center"><a href="https://aritzgsc.pages.dev/en/">View portfolio ↗︎</a> · <a href="https://www.linkedin.com/in/aritzgsc">Connect on LinkedIn ↗︎</a></p>
